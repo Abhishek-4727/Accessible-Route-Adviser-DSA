@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accessible Route Adviser — API Status (Phase 2)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; color: #0f172a; background: #f8fafc; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Accessible Route Adviser — C++17 REST API (Phase 2)</h1>
+    <p>Backend server is running. The interactive SVG dashboard will be built in Phase 3.</p>
+    <p>Available endpoints: <code>GET /api/health</code>, <code>GET /api/campus</code>, <code>POST /api/route</code>, <code>GET /api/search?q=</code>, <code>POST /api/paths/toggle</code>, <code>POST /api/paths/undo</code>, <code>GET /api/connectivity</code>, <code>POST /api/visualize/dijkstra</code>, <code>POST /api/visualize/bfs</code>, <code>GET /api/visualize/trie?q=</code>, <code>GET /api/visualize/undo</code>.</p>
+  </div>
+  <div class="card">
+    <h3>Live Health &amp; Connectivity Check</h3>
+    <pre id="out">Loading /api/health...</pre>
+  </div>
+  <script>
+    fetch('/api/health').then(r => r.json()).then(d => {
+      document.getElementById('out').textContent = JSON.stringify(d, null, 2);
+    }).catch(e => {
+      document.getElementById('out').textContent = 'Error: ' + e;
+    });
+  </script>
+</body>
+</html>
