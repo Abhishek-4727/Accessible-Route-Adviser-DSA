@@ -3,30 +3,202 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Accessible Route Adviser — API Status (Phase 2)</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; color: #0f172a; background: #f8fafc; }
-    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
-    pre { background: #0f172a; color: #e2e8f0; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
-    code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; }
-  </style>
+  <title>Accessible Route Adviser — RVCE Campus (C++17 DSA)</title>
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <div class="card">
-    <h1>Accessible Route Adviser — C++17 REST API (Phase 2)</h1>
-    <p>Backend server is running. The interactive SVG dashboard will be built in Phase 3.</p>
-    <p>Available endpoints: <code>GET /api/health</code>, <code>GET /api/campus</code>, <code>POST /api/route</code>, <code>GET /api/search?q=</code>, <code>POST /api/paths/toggle</code>, <code>POST /api/paths/undo</code>, <code>GET /api/connectivity</code>, <code>POST /api/visualize/dijkstra</code>, <code>POST /api/visualize/bfs</code>, <code>GET /api/visualize/trie?q=</code>, <code>GET /api/visualize/undo</code>.</p>
-  </div>
-  <div class="card">
-    <h3>Live Health &amp; Connectivity Check</h3>
-    <pre id="out">Loading /api/health...</pre>
-  </div>
-  <script>
-    fetch('/api/health').then(r => r.json()).then(d => {
-      document.getElementById('out').textContent = JSON.stringify(d, null, 2);
-    }).catch(e => {
-      document.getElementById('out').textContent = 'Error: ' + e;
-    });
-  </script>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="brand-title">Accessible Route Adviser — RVCE Campus</div>
+      <div class="brand-sub">C++17 Custom DSA Engine · REST API at <code>localhost:8080</code></div>
+    </div>
+
+    <nav class="nav-tabs" aria-label="Main views">
+      <button class="tab-btn active" data-tab="dashboard" id="tabBtnDashboard">Campus Dashboard</button>
+      <button class="tab-btn" data-tab="visualizer" id="tabBtnVisualizer">DS Visualizer</button>
+    </nav>
+
+    <div class="topbar-stats">
+      <span class="stat-pill" title="Weighted Undirected Adjacency List + HashTable">
+        <strong id="statGraph">24 / 34</strong>
+        <span class="ds-tag">Graph + HashTable · O(1)</span>
+      </span>
+      <span class="stat-pill" id="statConnPill" title="Union-Find over open paths">
+        <strong id="statComponents">Components: —</strong>
+        <span class="ds-tag">Union-Find · O(α(V))</span>
+      </span>
+      <span class="stat-pill" title="Undo Stack for path closures">
+        <strong id="statUndo">Undo: 0</strong>
+        <span class="ds-tag">Stack · O(1)</span>
+      </span>
+    </div>
+  </header>
+
+  <main id="viewDashboard" class="view-pane active">
+    <!-- Top Controls: Trie Search + Route Form + Presets -->
+    <section class="controls-bar card">
+      <div class="controls-grid">
+        <div class="search-box-wrap">
+          <div class="field-header">
+            <label for="trieSearchInput">Building Search</label>
+            <span class="ds-badge">Trie · O(L + K)</span>
+          </div>
+          <div class="search-input-row">
+            <input id="trieSearchInput" type="text" placeholder="Search building or ID (e.g. cse, lib, dth, gate)..." autocomplete="off" />
+            <button id="clearSearchBtn" class="btn btn-ghost btn-sm" title="Clear search">Clear</button>
+          </div>
+          <div id="trieDropdown" class="autocomplete-dropdown hidden" role="listbox"></div>
+        </div>
+
+        <div class="route-form-wrap">
+          <div class="field-header">
+            <label>Route Planner</label>
+            <span class="ds-badge">Dijkstra + Min-Heap · O((V + E) log V)</span>
+          </div>
+          <div class="route-inputs-row">
+            <select id="startSelect" aria-label="Start location"></select>
+            <button id="swapBtn" class="btn btn-ghost btn-icon" title="Swap start and destination">⇄</button>
+            <select id="destSelect" aria-label="Destination location"></select>
+            <select id="policySelect" aria-label="Accessibility policy">
+              <option value="AVOID_KNOWN_NO">Avoid known non-step-free (YES + UNKNOWN)</option>
+              <option value="CONFIRMED_ONLY">Confirmed step-free only (YES only)</option>
+            </select>
+            <button id="findRouteBtn" class="btn btn-primary">Find Routes</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="presets-row">
+        <span class="presets-label">Quick Scenarios:</span>
+        <button class="preset-pill" data-start="cse_dept" data-dest="eee_dept" data-policy="AVOID_KNOWN_NO">Detour (CSE → EEE)</button>
+        <button class="preset-pill" data-start="main_gate" data-dest="civil_dept" data-policy="AVOID_KNOWN_NO">Identical (Main Gate → Civil)</button>
+        <button class="preset-pill" data-start="cse_dept" data-dest="health_centre" data-policy="AVOID_KNOWN_NO">Unknown (CSE → Health Ctr)</button>
+        <button class="preset-pill" data-start="mech_dept" data-dest="mv_hostel" data-policy="CONFIRMED_ONLY">No Step-Free (Mech → MV Hostel)</button>
+        <button class="preset-pill" data-start="main_gate" data-dest="demo_isolated" data-policy="AVOID_KNOWN_NO">Isolated (Main Gate → Demo)</button>
+      </div>
+    </section>
+
+    <!-- Main Split: SVG Campus Map (Left) + Route Results (Right) -->
+    <section class="workspace-grid">
+      <!-- Map Column -->
+      <div class="card map-card">
+        <div class="map-toolbar">
+          <div class="map-toolbar-left">
+            <h2 class="section-title">Interactive Campus Map</h2>
+            <span class="ds-badge">Adjacency List · O(V + E)</span>
+          </div>
+          <div class="map-toolbar-actions">
+            <button id="toggleConnViewBtn" class="btn btn-outline btn-sm" title="Color disconnected components computed by C++ Union-Find">
+              Connectivity View <span class="mini-tag">Union-Find · O(α(V))</span>
+            </button>
+            <button id="undoBtn" class="btn btn-outline btn-sm" disabled title="Undo last path closure/reopen">
+              Undo (<span id="undoBtnCount">0</span>) <span class="mini-tag">Stack · O(1)</span>
+            </button>
+            <button id="resetPathsBtn" class="btn btn-ghost btn-sm" title="Restore all paths to default open/closed state">Reset Paths</button>
+          </div>
+        </div>
+
+        <div class="route-overlay-bar">
+          <span class="overlay-hint">Click any <strong>path</strong> to close/reopen it · Click any <strong>building</strong> to inspect</span>
+          <div class="overlay-toggles">
+            <label class="chk-pill chk-shortest"><input type="checkbox" id="showShortestChk" checked /> Shortest</label>
+            <label class="chk-pill chk-accessible"><input type="checkbox" id="showAccessibleChk" checked /> Accessible</label>
+            <label class="chk-pill chk-bfs"><input type="checkbox" id="showBfsChk" checked /> Fewest-Stops (BFS)</label>
+          </div>
+        </div>
+
+        <div class="svg-wrapper">
+          <svg id="campusSvg" viewBox="0 0 960 600" role="img" aria-label="RVCE Campus Map"></svg>
+          <div id="mapToast" class="map-toast hidden"></div>
+        </div>
+
+        <div class="map-footer">
+          <div class="legend-row" id="mapLegend">
+            <span class="leg-item"><i class="swatch sw-yes"></i> Step-free (YES)</span>
+            <span class="leg-item"><i class="swatch sw-unk"></i> Unknown</span>
+            <span class="leg-item"><i class="swatch sw-no"></i> Has steps (NO)</span>
+            <span class="leg-item"><i class="swatch sw-closed"></i> Closed</span>
+            <span class="leg-item"><i class="swatch sw-short"></i> Shortest route</span>
+            <span class="leg-item"><i class="swatch sw-acc"></i> Accessible route</span>
+            <span class="leg-item"><i class="swatch sw-bfs"></i> BFS fewest-stops</span>
+          </div>
+
+          <div id="connectivityPanel" class="connectivity-panel hidden">
+            <div class="conn-header">
+              <strong>Union-Find Connected Components (<span id="connCountText">0</span>)</strong>
+              <span class="ds-badge">Union-Find · O(α(V))</span>
+            </div>
+            <div id="connGroupsList" class="conn-groups"></div>
+          </div>
+
+          <div id="inspectorCard" class="inspector-card">
+            <div class="inspector-empty">Click any building or gate on the map (or search above) to inspect its accessibility details.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Routes & Advisory Column -->
+      <div class="results-column">
+        <div id="advisoryCard" class="card advisory-card">
+          <div class="advisory-title">Route Comparison &amp; Advisory</div>
+          <div id="advisoryText" class="advisory-text">Select a start and destination or click a quick scenario above to compute Shortest, Accessible, and Fewest-Stops routes.</div>
+        </div>
+
+        <div class="side-by-side-routes">
+          <article class="card route-card route-card-shortest">
+            <div class="route-card-header">
+              <div>
+                <h3>Shortest Route</h3>
+                <span class="ds-badge">Dijkstra + Min-Heap · O((V + E) log V)</span>
+              </div>
+              <span id="shortestBadge" class="status-badge neutral">Ready</span>
+            </div>
+            <div id="shortestMetrics" class="route-metrics"></div>
+            <div id="shortestBody" class="route-body">No route queried yet.</div>
+          </article>
+
+          <article class="card route-card route-card-accessible">
+            <div class="route-card-header">
+              <div>
+                <h3>Accessible Route</h3>
+                <span class="ds-badge">Dijkstra + Min-Heap · O((V + E) log V)</span>
+              </div>
+              <span id="accessibleBadge" class="status-badge neutral">Ready</span>
+            </div>
+            <div id="accessibleMetrics" class="route-metrics"></div>
+            <div id="accessibleBody" class="route-body">No route queried yet.</div>
+          </article>
+        </div>
+
+        <article class="card route-card route-card-bfs">
+          <div class="route-card-header">
+            <div>
+              <h3>Fewest-Stops Route</h3>
+              <span class="ds-badge">BFS + FIFO Queue · O(V + E)</span>
+            </div>
+            <span id="bfsBadge" class="status-badge neutral">Ready</span>
+          </div>
+          <div id="bfsMetrics" class="route-metrics"></div>
+          <div id="bfsBody" class="route-body">Computes the minimum number of path segments (hops) over open paths using a custom FIFO Queue.</div>
+        </article>
+
+        <details class="card disclaimer-card">
+          <summary>Campus Data Info &amp; Disclaimer</summary>
+          <p id="disclaimerText" class="disclaimer-body"></p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Phase 4 Placeholder View -->
+  <main id="viewVisualizer" class="view-pane">
+    <section class="card placeholder-viz">
+      <h2>DS Visualizer (Phase 4)</h2>
+      <p>Interactive step-by-step animations for Dijkstra's Min-Heap, BFS Queue, Undo Stack, and Trie Traversal will be added in Phase 4. All trace endpoints (<code>/api/visualize/*</code>) are already live on the C++17 backend.</p>
+      <button class="btn btn-primary" id="backToDashboardBtn">Back to Campus Dashboard</button>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
 </body>
 </html>
