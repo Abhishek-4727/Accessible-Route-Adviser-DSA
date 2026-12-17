@@ -1,0 +1,1728 @@
+main_gate	main_gate	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+main_gate	main_gate	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+main_gate	main_gate	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+main_gate	back_gate	NONE	FOUND	940	6	POSSIBLY_STEP_FREE	path_001,path_002,path_005,path_008,path_011,path_033
+main_gate	back_gate	AVOID_KNOWN_NO	FOUND	940	6	POSSIBLY_STEP_FREE	path_001,path_002,path_005,path_008,path_011,path_033
+main_gate	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+main_gate	civil_dept	NONE	FOUND	50	1	CONFIRMED_STEP_FREE	path_001
+main_gate	civil_dept	AVOID_KNOWN_NO	FOUND	50	1	CONFIRMED_STEP_FREE	path_001
+main_gate	civil_dept	CONFIRMED_ONLY	FOUND	50	1	CONFIRMED_STEP_FREE	path_001
+main_gate	cse_dept	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_001,path_002
+main_gate	cse_dept	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_001,path_002
+main_gate	cse_dept	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_001,path_002
+main_gate	health_centre	NONE	FOUND	350	3	POSSIBLY_STEP_FREE	path_001,path_002,path_004
+main_gate	health_centre	AVOID_KNOWN_NO	FOUND	350	3	POSSIBLY_STEP_FREE	path_001,path_002,path_004
+main_gate	health_centre	CONFIRMED_ONLY	FOUND	670	5	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008,path_028
+main_gate	eee_dept	NONE	FOUND	230	2	CONFIRMED_STEP_FREE	path_001,path_003
+main_gate	eee_dept	AVOID_KNOWN_NO	FOUND	230	2	CONFIRMED_STEP_FREE	path_001,path_003
+main_gate	eee_dept	CONFIRMED_ONLY	FOUND	230	2	CONFIRMED_STEP_FREE	path_001,path_003
+main_gate	ece_dept	NONE	FOUND	280	1	CONFIRMED_STEP_FREE	path_032
+main_gate	ece_dept	AVOID_KNOWN_NO	FOUND	280	1	CONFIRMED_STEP_FREE	path_032
+main_gate	ece_dept	CONFIRMED_ONLY	FOUND	280	1	CONFIRMED_STEP_FREE	path_032
+main_gate	krishna_hostel	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_001,path_002,path_005
+main_gate	krishna_hostel	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_001,path_002,path_005
+main_gate	krishna_hostel	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_001,path_002,path_005
+main_gate	iem_dept	NONE	FOUND	450	3	CONFIRMED_STEP_FREE	path_001,path_003,path_027
+main_gate	iem_dept	AVOID_KNOWN_NO	FOUND	450	3	CONFIRMED_STEP_FREE	path_001,path_003,path_027
+main_gate	iem_dept	CONFIRMED_ONLY	FOUND	450	3	CONFIRMED_STEP_FREE	path_001,path_003,path_027
+main_gate	quadrangle	NONE	FOUND	550	4	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013
+main_gate	quadrangle	AVOID_KNOWN_NO	FOUND	550	4	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013
+main_gate	quadrangle	CONFIRMED_ONLY	FOUND	550	4	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013
+main_gate	admin_block	NONE	FOUND	480	2	CONFIRMED_STEP_FREE	path_032,path_020
+main_gate	admin_block	AVOID_KNOWN_NO	FOUND	480	2	CONFIRMED_STEP_FREE	path_032,path_020
+main_gate	admin_block	CONFIRMED_ONLY	FOUND	480	2	CONFIRMED_STEP_FREE	path_032,path_020
+main_gate	mech_dept	NONE	FOUND	580	3	CONFIRMED_STEP_FREE	path_032,path_020,path_014
+main_gate	mech_dept	AVOID_KNOWN_NO	FOUND	580	3	CONFIRMED_STEP_FREE	path_032,path_020,path_014
+main_gate	mech_dept	CONFIRMED_ONLY	FOUND	580	3	CONFIRMED_STEP_FREE	path_032,path_020,path_014
+main_gate	dth	NONE	FOUND	560	3	CONFIRMED_STEP_FREE	path_032,path_020,path_015
+main_gate	dth	AVOID_KNOWN_NO	FOUND	560	3	CONFIRMED_STEP_FREE	path_032,path_020,path_015
+main_gate	dth	CONFIRMED_ONLY	FOUND	560	3	CONFIRMED_STEP_FREE	path_032,path_020,path_015
+main_gate	main_canteen	NONE	FOUND	670	5	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013,path_016
+main_gate	main_canteen	AVOID_KNOWN_NO	FOUND	670	5	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013,path_016
+main_gate	main_canteen	CONFIRMED_ONLY	FOUND	670	5	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013,path_016
+main_gate	library	NONE	FOUND	660	5	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013,path_034
+main_gate	library	AVOID_KNOWN_NO	FOUND	660	5	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013,path_034
+main_gate	library	CONFIRMED_ONLY	FOUND	660	5	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013,path_034
+main_gate	chemical_dept	NONE	FOUND	750	6	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013,path_034,path_019
+main_gate	chemical_dept	AVOID_KNOWN_NO	FOUND	750	6	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013,path_034,path_019
+main_gate	chemical_dept	CONFIRMED_ONLY	FOUND	750	6	CONFIRMED_STEP_FREE	path_001,path_003,path_027,path_013,path_034,path_019
+main_gate	et_dept	NONE	FOUND	770	6	POSSIBLY_STEP_FREE	path_001,path_003,path_027,path_013,path_016,path_018
+main_gate	et_dept	AVOID_KNOWN_NO	FOUND	770	6	POSSIBLY_STEP_FREE	path_001,path_003,path_027,path_013,path_016,path_018
+main_gate	et_dept	CONFIRMED_ONLY	FOUND	790	6	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008,path_011,path_030
+main_gate	cauvery_hostel	NONE	FOUND	470	4	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008
+main_gate	cauvery_hostel	AVOID_KNOWN_NO	FOUND	470	4	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008
+main_gate	cauvery_hostel	CONFIRMED_ONLY	FOUND	470	4	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008
+main_gate	maths_dept	NONE	FOUND	550	5	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008,path_010
+main_gate	maths_dept	AVOID_KNOWN_NO	FOUND	550	5	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008,path_010
+main_gate	maths_dept	CONFIRMED_ONLY	FOUND	550	5	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008,path_010
+main_gate	aero_ise_dept	NONE	FOUND	590	5	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008,path_011
+main_gate	aero_ise_dept	AVOID_KNOWN_NO	FOUND	590	5	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008,path_011
+main_gate	aero_ise_dept	CONFIRMED_ONLY	FOUND	590	5	CONFIRMED_STEP_FREE	path_001,path_002,path_005,path_008,path_011
+main_gate	mv_hostel	NONE	FOUND	840	6	NOT_STEP_FREE	path_001,path_002,path_005,path_008,path_011,path_021
+main_gate	mv_hostel	AVOID_KNOWN_NO	FOUND	970	7	POSSIBLY_STEP_FREE	path_001,path_002,path_005,path_008,path_011,path_026,path_022
+main_gate	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+main_gate	chamundi_hostel	NONE	FOUND	890	6	POSSIBLY_STEP_FREE	path_001,path_002,path_005,path_008,path_011,path_026
+main_gate	chamundi_hostel	AVOID_KNOWN_NO	FOUND	890	6	POSSIBLY_STEP_FREE	path_001,path_002,path_005,path_008,path_011,path_026
+main_gate	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+main_gate	dj_hostel	NONE	FOUND	940	7	NOT_STEP_FREE	path_001,path_002,path_005,path_008,path_011,path_021,path_023
+main_gate	dj_hostel	AVOID_KNOWN_NO	FOUND	1020	7	POSSIBLY_STEP_FREE	path_001,path_002,path_005,path_008,path_011,path_033,path_024
+main_gate	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+main_gate	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+main_gate	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+main_gate	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+back_gate	main_gate	NONE	FOUND	940	6	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_005,path_002,path_001
+back_gate	main_gate	AVOID_KNOWN_NO	FOUND	940	6	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_005,path_002,path_001
+back_gate	main_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	back_gate	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+back_gate	back_gate	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+back_gate	back_gate	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+back_gate	civil_dept	NONE	FOUND	890	5	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_005,path_002
+back_gate	civil_dept	AVOID_KNOWN_NO	FOUND	890	5	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_005,path_002
+back_gate	civil_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	cse_dept	NONE	FOUND	690	4	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_005
+back_gate	cse_dept	AVOID_KNOWN_NO	FOUND	690	4	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_005
+back_gate	cse_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	health_centre	NONE	FOUND	670	3	POSSIBLY_STEP_FREE	path_033,path_011,path_028
+back_gate	health_centre	AVOID_KNOWN_NO	FOUND	670	3	POSSIBLY_STEP_FREE	path_033,path_011,path_028
+back_gate	health_centre	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	eee_dept	NONE	FOUND	840	5	NOT_STEP_FREE	path_033,path_011,path_008,path_005,path_006
+back_gate	eee_dept	AVOID_KNOWN_NO	FOUND	940	5	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009,path_027
+back_gate	eee_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	ece_dept	NONE	FOUND	970	6	NOT_STEP_FREE	path_033,path_011,path_008,path_005,path_006,path_007
+back_gate	ece_dept	AVOID_KNOWN_NO	FOUND	1070	6	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009,path_012,path_020
+back_gate	ece_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	krishna_hostel	NONE	FOUND	570	3	POSSIBLY_STEP_FREE	path_033,path_011,path_008
+back_gate	krishna_hostel	AVOID_KNOWN_NO	FOUND	570	3	POSSIBLY_STEP_FREE	path_033,path_011,path_008
+back_gate	krishna_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	iem_dept	NONE	FOUND	720	4	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009
+back_gate	iem_dept	AVOID_KNOWN_NO	FOUND	720	4	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009
+back_gate	iem_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	quadrangle	NONE	FOUND	770	4	POSSIBLY_STEP_FREE	path_033,path_030,path_018,path_016
+back_gate	quadrangle	AVOID_KNOWN_NO	FOUND	770	4	POSSIBLY_STEP_FREE	path_033,path_030,path_018,path_016
+back_gate	quadrangle	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	admin_block	NONE	FOUND	870	5	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009,path_012
+back_gate	admin_block	AVOID_KNOWN_NO	FOUND	870	5	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009,path_012
+back_gate	admin_block	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	mech_dept	NONE	FOUND	970	6	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009,path_012,path_014
+back_gate	mech_dept	AVOID_KNOWN_NO	FOUND	970	6	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009,path_012,path_014
+back_gate	mech_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	dth	NONE	FOUND	950	6	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009,path_012,path_015
+back_gate	dth	AVOID_KNOWN_NO	FOUND	950	6	POSSIBLY_STEP_FREE	path_033,path_011,path_008,path_009,path_012,path_015
+back_gate	dth	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	main_canteen	NONE	FOUND	650	3	POSSIBLY_STEP_FREE	path_033,path_030,path_018
+back_gate	main_canteen	AVOID_KNOWN_NO	FOUND	650	3	POSSIBLY_STEP_FREE	path_033,path_030,path_018
+back_gate	main_canteen	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	library	NONE	FOUND	730	4	POSSIBLY_STEP_FREE	path_033,path_030,path_018,path_017
+back_gate	library	AVOID_KNOWN_NO	FOUND	730	4	POSSIBLY_STEP_FREE	path_033,path_030,path_018,path_017
+back_gate	library	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	chemical_dept	NONE	FOUND	660	3	POSSIBLY_STEP_FREE	path_033,path_030,path_031
+back_gate	chemical_dept	AVOID_KNOWN_NO	FOUND	660	3	POSSIBLY_STEP_FREE	path_033,path_030,path_031
+back_gate	chemical_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	et_dept	NONE	FOUND	550	2	POSSIBLY_STEP_FREE	path_033,path_030
+back_gate	et_dept	AVOID_KNOWN_NO	FOUND	550	2	POSSIBLY_STEP_FREE	path_033,path_030
+back_gate	et_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	cauvery_hostel	NONE	FOUND	470	2	POSSIBLY_STEP_FREE	path_033,path_011
+back_gate	cauvery_hostel	AVOID_KNOWN_NO	FOUND	470	2	POSSIBLY_STEP_FREE	path_033,path_011
+back_gate	cauvery_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	maths_dept	NONE	FOUND	550	3	POSSIBLY_STEP_FREE	path_033,path_011,path_010
+back_gate	maths_dept	AVOID_KNOWN_NO	FOUND	550	3	POSSIBLY_STEP_FREE	path_033,path_011,path_010
+back_gate	maths_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	aero_ise_dept	NONE	FOUND	350	1	POSSIBLY_STEP_FREE	path_033
+back_gate	aero_ise_dept	AVOID_KNOWN_NO	FOUND	350	1	POSSIBLY_STEP_FREE	path_033
+back_gate	aero_ise_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+back_gate	mv_hostel	NONE	FOUND	150	1	POSSIBLY_STEP_FREE	path_025
+back_gate	mv_hostel	AVOID_KNOWN_NO	FOUND	150	1	POSSIBLY_STEP_FREE	path_025
+back_gate	mv_hostel	CONFIRMED_ONLY	FOUND	180	2	CONFIRMED_STEP_FREE	path_024,path_023
+back_gate	chamundi_hostel	NONE	FOUND	230	2	POSSIBLY_STEP_FREE	path_025,path_022
+back_gate	chamundi_hostel	AVOID_KNOWN_NO	FOUND	230	2	POSSIBLY_STEP_FREE	path_025,path_022
+back_gate	chamundi_hostel	CONFIRMED_ONLY	FOUND	260	3	CONFIRMED_STEP_FREE	path_024,path_023,path_022
+back_gate	dj_hostel	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_024
+back_gate	dj_hostel	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_024
+back_gate	dj_hostel	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_024
+back_gate	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+back_gate	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+back_gate	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+civil_dept	main_gate	NONE	FOUND	50	1	CONFIRMED_STEP_FREE	path_001
+civil_dept	main_gate	AVOID_KNOWN_NO	FOUND	50	1	CONFIRMED_STEP_FREE	path_001
+civil_dept	main_gate	CONFIRMED_ONLY	FOUND	50	1	CONFIRMED_STEP_FREE	path_001
+civil_dept	back_gate	NONE	FOUND	890	5	POSSIBLY_STEP_FREE	path_002,path_005,path_008,path_011,path_033
+civil_dept	back_gate	AVOID_KNOWN_NO	FOUND	890	5	POSSIBLY_STEP_FREE	path_002,path_005,path_008,path_011,path_033
+civil_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+civil_dept	civil_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+civil_dept	civil_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+civil_dept	civil_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+civil_dept	cse_dept	NONE	FOUND	200	1	CONFIRMED_STEP_FREE	path_002
+civil_dept	cse_dept	AVOID_KNOWN_NO	FOUND	200	1	CONFIRMED_STEP_FREE	path_002
+civil_dept	cse_dept	CONFIRMED_ONLY	FOUND	200	1	CONFIRMED_STEP_FREE	path_002
+civil_dept	health_centre	NONE	FOUND	300	2	POSSIBLY_STEP_FREE	path_002,path_004
+civil_dept	health_centre	AVOID_KNOWN_NO	FOUND	300	2	POSSIBLY_STEP_FREE	path_002,path_004
+civil_dept	health_centre	CONFIRMED_ONLY	FOUND	620	4	CONFIRMED_STEP_FREE	path_002,path_005,path_008,path_028
+civil_dept	eee_dept	NONE	FOUND	180	1	CONFIRMED_STEP_FREE	path_003
+civil_dept	eee_dept	AVOID_KNOWN_NO	FOUND	180	1	CONFIRMED_STEP_FREE	path_003
+civil_dept	eee_dept	CONFIRMED_ONLY	FOUND	180	1	CONFIRMED_STEP_FREE	path_003
+civil_dept	ece_dept	NONE	FOUND	310	2	CONFIRMED_STEP_FREE	path_003,path_007
+civil_dept	ece_dept	AVOID_KNOWN_NO	FOUND	310	2	CONFIRMED_STEP_FREE	path_003,path_007
+civil_dept	ece_dept	CONFIRMED_ONLY	FOUND	310	2	CONFIRMED_STEP_FREE	path_003,path_007
+civil_dept	krishna_hostel	NONE	FOUND	320	2	CONFIRMED_STEP_FREE	path_002,path_005
+civil_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	320	2	CONFIRMED_STEP_FREE	path_002,path_005
+civil_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	320	2	CONFIRMED_STEP_FREE	path_002,path_005
+civil_dept	iem_dept	NONE	FOUND	400	2	CONFIRMED_STEP_FREE	path_003,path_027
+civil_dept	iem_dept	AVOID_KNOWN_NO	FOUND	400	2	CONFIRMED_STEP_FREE	path_003,path_027
+civil_dept	iem_dept	CONFIRMED_ONLY	FOUND	400	2	CONFIRMED_STEP_FREE	path_003,path_027
+civil_dept	quadrangle	NONE	FOUND	500	3	CONFIRMED_STEP_FREE	path_003,path_027,path_013
+civil_dept	quadrangle	AVOID_KNOWN_NO	FOUND	500	3	CONFIRMED_STEP_FREE	path_003,path_027,path_013
+civil_dept	quadrangle	CONFIRMED_ONLY	FOUND	500	3	CONFIRMED_STEP_FREE	path_003,path_027,path_013
+civil_dept	admin_block	NONE	FOUND	510	3	CONFIRMED_STEP_FREE	path_003,path_007,path_020
+civil_dept	admin_block	AVOID_KNOWN_NO	FOUND	510	3	CONFIRMED_STEP_FREE	path_003,path_007,path_020
+civil_dept	admin_block	CONFIRMED_ONLY	FOUND	510	3	CONFIRMED_STEP_FREE	path_003,path_007,path_020
+civil_dept	mech_dept	NONE	FOUND	610	4	CONFIRMED_STEP_FREE	path_003,path_007,path_020,path_014
+civil_dept	mech_dept	AVOID_KNOWN_NO	FOUND	610	4	CONFIRMED_STEP_FREE	path_003,path_007,path_020,path_014
+civil_dept	mech_dept	CONFIRMED_ONLY	FOUND	610	4	CONFIRMED_STEP_FREE	path_003,path_007,path_020,path_014
+civil_dept	dth	NONE	FOUND	590	4	CONFIRMED_STEP_FREE	path_003,path_007,path_020,path_015
+civil_dept	dth	AVOID_KNOWN_NO	FOUND	590	4	CONFIRMED_STEP_FREE	path_003,path_007,path_020,path_015
+civil_dept	dth	CONFIRMED_ONLY	FOUND	590	4	CONFIRMED_STEP_FREE	path_003,path_007,path_020,path_015
+civil_dept	main_canteen	NONE	FOUND	620	4	CONFIRMED_STEP_FREE	path_003,path_027,path_013,path_016
+civil_dept	main_canteen	AVOID_KNOWN_NO	FOUND	620	4	CONFIRMED_STEP_FREE	path_003,path_027,path_013,path_016
+civil_dept	main_canteen	CONFIRMED_ONLY	FOUND	620	4	CONFIRMED_STEP_FREE	path_003,path_027,path_013,path_016
+civil_dept	library	NONE	FOUND	610	4	CONFIRMED_STEP_FREE	path_003,path_027,path_013,path_034
+civil_dept	library	AVOID_KNOWN_NO	FOUND	610	4	CONFIRMED_STEP_FREE	path_003,path_027,path_013,path_034
+civil_dept	library	CONFIRMED_ONLY	FOUND	610	4	CONFIRMED_STEP_FREE	path_003,path_027,path_013,path_034
+civil_dept	chemical_dept	NONE	FOUND	700	5	CONFIRMED_STEP_FREE	path_003,path_027,path_013,path_034,path_019
+civil_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	700	5	CONFIRMED_STEP_FREE	path_003,path_027,path_013,path_034,path_019
+civil_dept	chemical_dept	CONFIRMED_ONLY	FOUND	700	5	CONFIRMED_STEP_FREE	path_003,path_027,path_013,path_034,path_019
+civil_dept	et_dept	NONE	FOUND	720	5	POSSIBLY_STEP_FREE	path_003,path_027,path_013,path_016,path_018
+civil_dept	et_dept	AVOID_KNOWN_NO	FOUND	720	5	POSSIBLY_STEP_FREE	path_003,path_027,path_013,path_016,path_018
+civil_dept	et_dept	CONFIRMED_ONLY	FOUND	740	5	CONFIRMED_STEP_FREE	path_002,path_005,path_008,path_011,path_030
+civil_dept	cauvery_hostel	NONE	FOUND	420	3	CONFIRMED_STEP_FREE	path_002,path_005,path_008
+civil_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	420	3	CONFIRMED_STEP_FREE	path_002,path_005,path_008
+civil_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	420	3	CONFIRMED_STEP_FREE	path_002,path_005,path_008
+civil_dept	maths_dept	NONE	FOUND	500	4	CONFIRMED_STEP_FREE	path_002,path_005,path_008,path_010
+civil_dept	maths_dept	AVOID_KNOWN_NO	FOUND	500	4	CONFIRMED_STEP_FREE	path_002,path_005,path_008,path_010
+civil_dept	maths_dept	CONFIRMED_ONLY	FOUND	500	4	CONFIRMED_STEP_FREE	path_002,path_005,path_008,path_010
+civil_dept	aero_ise_dept	NONE	FOUND	540	4	CONFIRMED_STEP_FREE	path_002,path_005,path_008,path_011
+civil_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	540	4	CONFIRMED_STEP_FREE	path_002,path_005,path_008,path_011
+civil_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	540	4	CONFIRMED_STEP_FREE	path_002,path_005,path_008,path_011
+civil_dept	mv_hostel	NONE	FOUND	790	5	NOT_STEP_FREE	path_002,path_005,path_008,path_011,path_021
+civil_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	920	6	POSSIBLY_STEP_FREE	path_002,path_005,path_008,path_011,path_026,path_022
+civil_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+civil_dept	chamundi_hostel	NONE	FOUND	840	5	POSSIBLY_STEP_FREE	path_002,path_005,path_008,path_011,path_026
+civil_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	840	5	POSSIBLY_STEP_FREE	path_002,path_005,path_008,path_011,path_026
+civil_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+civil_dept	dj_hostel	NONE	FOUND	890	6	NOT_STEP_FREE	path_002,path_005,path_008,path_011,path_021,path_023
+civil_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	970	6	POSSIBLY_STEP_FREE	path_002,path_005,path_008,path_011,path_033,path_024
+civil_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+civil_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+civil_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+civil_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+cse_dept	main_gate	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_002,path_001
+cse_dept	main_gate	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_002,path_001
+cse_dept	main_gate	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_002,path_001
+cse_dept	back_gate	NONE	FOUND	690	4	POSSIBLY_STEP_FREE	path_005,path_008,path_011,path_033
+cse_dept	back_gate	AVOID_KNOWN_NO	FOUND	690	4	POSSIBLY_STEP_FREE	path_005,path_008,path_011,path_033
+cse_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+cse_dept	civil_dept	NONE	FOUND	200	1	CONFIRMED_STEP_FREE	path_002
+cse_dept	civil_dept	AVOID_KNOWN_NO	FOUND	200	1	CONFIRMED_STEP_FREE	path_002
+cse_dept	civil_dept	CONFIRMED_ONLY	FOUND	200	1	CONFIRMED_STEP_FREE	path_002
+cse_dept	cse_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+cse_dept	cse_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+cse_dept	cse_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+cse_dept	health_centre	NONE	FOUND	100	1	POSSIBLY_STEP_FREE	path_004
+cse_dept	health_centre	AVOID_KNOWN_NO	FOUND	100	1	POSSIBLY_STEP_FREE	path_004
+cse_dept	health_centre	CONFIRMED_ONLY	FOUND	420	3	CONFIRMED_STEP_FREE	path_005,path_008,path_028
+cse_dept	eee_dept	NONE	FOUND	150	1	NOT_STEP_FREE	path_006
+cse_dept	eee_dept	AVOID_KNOWN_NO	FOUND	380	2	CONFIRMED_STEP_FREE	path_002,path_003
+cse_dept	eee_dept	CONFIRMED_ONLY	FOUND	380	2	CONFIRMED_STEP_FREE	path_002,path_003
+cse_dept	ece_dept	NONE	FOUND	280	2	NOT_STEP_FREE	path_006,path_007
+cse_dept	ece_dept	AVOID_KNOWN_NO	FOUND	510	3	CONFIRMED_STEP_FREE	path_002,path_003,path_007
+cse_dept	ece_dept	CONFIRMED_ONLY	FOUND	510	3	CONFIRMED_STEP_FREE	path_002,path_003,path_007
+cse_dept	krishna_hostel	NONE	FOUND	120	1	CONFIRMED_STEP_FREE	path_005
+cse_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	120	1	CONFIRMED_STEP_FREE	path_005
+cse_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	120	1	CONFIRMED_STEP_FREE	path_005
+cse_dept	iem_dept	NONE	FOUND	270	2	CONFIRMED_STEP_FREE	path_005,path_009
+cse_dept	iem_dept	AVOID_KNOWN_NO	FOUND	270	2	CONFIRMED_STEP_FREE	path_005,path_009
+cse_dept	iem_dept	CONFIRMED_ONLY	FOUND	270	2	CONFIRMED_STEP_FREE	path_005,path_009
+cse_dept	quadrangle	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_005,path_009,path_013
+cse_dept	quadrangle	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_005,path_009,path_013
+cse_dept	quadrangle	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_005,path_009,path_013
+cse_dept	admin_block	NONE	FOUND	420	3	CONFIRMED_STEP_FREE	path_005,path_009,path_012
+cse_dept	admin_block	AVOID_KNOWN_NO	FOUND	420	3	CONFIRMED_STEP_FREE	path_005,path_009,path_012
+cse_dept	admin_block	CONFIRMED_ONLY	FOUND	420	3	CONFIRMED_STEP_FREE	path_005,path_009,path_012
+cse_dept	mech_dept	NONE	FOUND	520	4	CONFIRMED_STEP_FREE	path_005,path_009,path_012,path_014
+cse_dept	mech_dept	AVOID_KNOWN_NO	FOUND	520	4	CONFIRMED_STEP_FREE	path_005,path_009,path_012,path_014
+cse_dept	mech_dept	CONFIRMED_ONLY	FOUND	520	4	CONFIRMED_STEP_FREE	path_005,path_009,path_012,path_014
+cse_dept	dth	NONE	FOUND	500	4	CONFIRMED_STEP_FREE	path_005,path_009,path_012,path_015
+cse_dept	dth	AVOID_KNOWN_NO	FOUND	500	4	CONFIRMED_STEP_FREE	path_005,path_009,path_012,path_015
+cse_dept	dth	CONFIRMED_ONLY	FOUND	500	4	CONFIRMED_STEP_FREE	path_005,path_009,path_012,path_015
+cse_dept	main_canteen	NONE	FOUND	490	4	CONFIRMED_STEP_FREE	path_005,path_009,path_013,path_016
+cse_dept	main_canteen	AVOID_KNOWN_NO	FOUND	490	4	CONFIRMED_STEP_FREE	path_005,path_009,path_013,path_016
+cse_dept	main_canteen	CONFIRMED_ONLY	FOUND	490	4	CONFIRMED_STEP_FREE	path_005,path_009,path_013,path_016
+cse_dept	library	NONE	FOUND	480	4	CONFIRMED_STEP_FREE	path_005,path_009,path_013,path_034
+cse_dept	library	AVOID_KNOWN_NO	FOUND	480	4	CONFIRMED_STEP_FREE	path_005,path_009,path_013,path_034
+cse_dept	library	CONFIRMED_ONLY	FOUND	480	4	CONFIRMED_STEP_FREE	path_005,path_009,path_013,path_034
+cse_dept	chemical_dept	NONE	FOUND	570	5	CONFIRMED_STEP_FREE	path_005,path_009,path_013,path_034,path_019
+cse_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	570	5	CONFIRMED_STEP_FREE	path_005,path_009,path_013,path_034,path_019
+cse_dept	chemical_dept	CONFIRMED_ONLY	FOUND	570	5	CONFIRMED_STEP_FREE	path_005,path_009,path_013,path_034,path_019
+cse_dept	et_dept	NONE	FOUND	540	4	CONFIRMED_STEP_FREE	path_005,path_008,path_011,path_030
+cse_dept	et_dept	AVOID_KNOWN_NO	FOUND	540	4	CONFIRMED_STEP_FREE	path_005,path_008,path_011,path_030
+cse_dept	et_dept	CONFIRMED_ONLY	FOUND	540	4	CONFIRMED_STEP_FREE	path_005,path_008,path_011,path_030
+cse_dept	cauvery_hostel	NONE	FOUND	220	2	CONFIRMED_STEP_FREE	path_005,path_008
+cse_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	220	2	CONFIRMED_STEP_FREE	path_005,path_008
+cse_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	220	2	CONFIRMED_STEP_FREE	path_005,path_008
+cse_dept	maths_dept	NONE	FOUND	300	3	CONFIRMED_STEP_FREE	path_005,path_008,path_010
+cse_dept	maths_dept	AVOID_KNOWN_NO	FOUND	300	3	CONFIRMED_STEP_FREE	path_005,path_008,path_010
+cse_dept	maths_dept	CONFIRMED_ONLY	FOUND	300	3	CONFIRMED_STEP_FREE	path_005,path_008,path_010
+cse_dept	aero_ise_dept	NONE	FOUND	340	3	CONFIRMED_STEP_FREE	path_005,path_008,path_011
+cse_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	340	3	CONFIRMED_STEP_FREE	path_005,path_008,path_011
+cse_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	340	3	CONFIRMED_STEP_FREE	path_005,path_008,path_011
+cse_dept	mv_hostel	NONE	FOUND	590	4	NOT_STEP_FREE	path_005,path_008,path_011,path_021
+cse_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	720	5	POSSIBLY_STEP_FREE	path_005,path_008,path_011,path_026,path_022
+cse_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+cse_dept	chamundi_hostel	NONE	FOUND	640	4	POSSIBLY_STEP_FREE	path_005,path_008,path_011,path_026
+cse_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	640	4	POSSIBLY_STEP_FREE	path_005,path_008,path_011,path_026
+cse_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+cse_dept	dj_hostel	NONE	FOUND	690	5	NOT_STEP_FREE	path_005,path_008,path_011,path_021,path_023
+cse_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	770	5	POSSIBLY_STEP_FREE	path_005,path_008,path_011,path_033,path_024
+cse_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+cse_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+cse_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+cse_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+health_centre	main_gate	NONE	FOUND	350	3	POSSIBLY_STEP_FREE	path_004,path_002,path_001
+health_centre	main_gate	AVOID_KNOWN_NO	FOUND	350	3	POSSIBLY_STEP_FREE	path_004,path_002,path_001
+health_centre	main_gate	CONFIRMED_ONLY	FOUND	670	5	CONFIRMED_STEP_FREE	path_028,path_008,path_005,path_002,path_001
+health_centre	back_gate	NONE	FOUND	670	3	POSSIBLY_STEP_FREE	path_028,path_011,path_033
+health_centre	back_gate	AVOID_KNOWN_NO	FOUND	670	3	POSSIBLY_STEP_FREE	path_028,path_011,path_033
+health_centre	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+health_centre	civil_dept	NONE	FOUND	300	2	POSSIBLY_STEP_FREE	path_004,path_002
+health_centre	civil_dept	AVOID_KNOWN_NO	FOUND	300	2	POSSIBLY_STEP_FREE	path_004,path_002
+health_centre	civil_dept	CONFIRMED_ONLY	FOUND	620	4	CONFIRMED_STEP_FREE	path_028,path_008,path_005,path_002
+health_centre	cse_dept	NONE	FOUND	100	1	POSSIBLY_STEP_FREE	path_004
+health_centre	cse_dept	AVOID_KNOWN_NO	FOUND	100	1	POSSIBLY_STEP_FREE	path_004
+health_centre	cse_dept	CONFIRMED_ONLY	FOUND	420	3	CONFIRMED_STEP_FREE	path_028,path_008,path_005
+health_centre	health_centre	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+health_centre	health_centre	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+health_centre	health_centre	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+health_centre	eee_dept	NONE	FOUND	250	2	NOT_STEP_FREE	path_004,path_006
+health_centre	eee_dept	AVOID_KNOWN_NO	FOUND	480	3	POSSIBLY_STEP_FREE	path_004,path_002,path_003
+health_centre	eee_dept	CONFIRMED_ONLY	FOUND	670	4	CONFIRMED_STEP_FREE	path_028,path_008,path_009,path_027
+health_centre	ece_dept	NONE	FOUND	380	3	NOT_STEP_FREE	path_004,path_006,path_007
+health_centre	ece_dept	AVOID_KNOWN_NO	FOUND	610	4	POSSIBLY_STEP_FREE	path_004,path_002,path_003,path_007
+health_centre	ece_dept	CONFIRMED_ONLY	FOUND	800	5	CONFIRMED_STEP_FREE	path_028,path_008,path_009,path_012,path_020
+health_centre	krishna_hostel	NONE	FOUND	220	2	POSSIBLY_STEP_FREE	path_004,path_005
+health_centre	krishna_hostel	AVOID_KNOWN_NO	FOUND	220	2	POSSIBLY_STEP_FREE	path_004,path_005
+health_centre	krishna_hostel	CONFIRMED_ONLY	FOUND	300	2	CONFIRMED_STEP_FREE	path_028,path_008
+health_centre	iem_dept	NONE	FOUND	370	3	POSSIBLY_STEP_FREE	path_004,path_005,path_009
+health_centre	iem_dept	AVOID_KNOWN_NO	FOUND	370	3	POSSIBLY_STEP_FREE	path_004,path_005,path_009
+health_centre	iem_dept	CONFIRMED_ONLY	FOUND	450	3	CONFIRMED_STEP_FREE	path_028,path_008,path_009
+health_centre	quadrangle	NONE	FOUND	470	4	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_013
+health_centre	quadrangle	AVOID_KNOWN_NO	FOUND	470	4	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_013
+health_centre	quadrangle	CONFIRMED_ONLY	FOUND	550	4	CONFIRMED_STEP_FREE	path_028,path_008,path_009,path_013
+health_centre	admin_block	NONE	FOUND	520	4	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_012
+health_centre	admin_block	AVOID_KNOWN_NO	FOUND	520	4	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_012
+health_centre	admin_block	CONFIRMED_ONLY	FOUND	600	4	CONFIRMED_STEP_FREE	path_028,path_008,path_009,path_012
+health_centre	mech_dept	NONE	FOUND	620	5	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_012,path_014
+health_centre	mech_dept	AVOID_KNOWN_NO	FOUND	620	5	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_012,path_014
+health_centre	mech_dept	CONFIRMED_ONLY	FOUND	700	5	CONFIRMED_STEP_FREE	path_028,path_008,path_009,path_012,path_014
+health_centre	dth	NONE	FOUND	600	5	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_012,path_015
+health_centre	dth	AVOID_KNOWN_NO	FOUND	600	5	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_012,path_015
+health_centre	dth	CONFIRMED_ONLY	FOUND	680	5	CONFIRMED_STEP_FREE	path_028,path_008,path_009,path_012,path_015
+health_centre	main_canteen	NONE	FOUND	590	5	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_013,path_016
+health_centre	main_canteen	AVOID_KNOWN_NO	FOUND	590	5	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_013,path_016
+health_centre	main_canteen	CONFIRMED_ONLY	FOUND	670	5	CONFIRMED_STEP_FREE	path_028,path_008,path_009,path_013,path_016
+health_centre	library	NONE	FOUND	580	5	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_013,path_034
+health_centre	library	AVOID_KNOWN_NO	FOUND	580	5	POSSIBLY_STEP_FREE	path_004,path_005,path_009,path_013,path_034
+health_centre	library	CONFIRMED_ONLY	FOUND	660	5	CONFIRMED_STEP_FREE	path_028,path_008,path_009,path_013,path_034
+health_centre	chemical_dept	NONE	FOUND	630	4	CONFIRMED_STEP_FREE	path_028,path_011,path_030,path_031
+health_centre	chemical_dept	AVOID_KNOWN_NO	FOUND	630	4	CONFIRMED_STEP_FREE	path_028,path_011,path_030,path_031
+health_centre	chemical_dept	CONFIRMED_ONLY	FOUND	630	4	CONFIRMED_STEP_FREE	path_028,path_011,path_030,path_031
+health_centre	et_dept	NONE	FOUND	520	3	CONFIRMED_STEP_FREE	path_028,path_011,path_030
+health_centre	et_dept	AVOID_KNOWN_NO	FOUND	520	3	CONFIRMED_STEP_FREE	path_028,path_011,path_030
+health_centre	et_dept	CONFIRMED_ONLY	FOUND	520	3	CONFIRMED_STEP_FREE	path_028,path_011,path_030
+health_centre	cauvery_hostel	NONE	FOUND	200	1	CONFIRMED_STEP_FREE	path_028
+health_centre	cauvery_hostel	AVOID_KNOWN_NO	FOUND	200	1	CONFIRMED_STEP_FREE	path_028
+health_centre	cauvery_hostel	CONFIRMED_ONLY	FOUND	200	1	CONFIRMED_STEP_FREE	path_028
+health_centre	maths_dept	NONE	FOUND	280	2	CONFIRMED_STEP_FREE	path_028,path_010
+health_centre	maths_dept	AVOID_KNOWN_NO	FOUND	280	2	CONFIRMED_STEP_FREE	path_028,path_010
+health_centre	maths_dept	CONFIRMED_ONLY	FOUND	280	2	CONFIRMED_STEP_FREE	path_028,path_010
+health_centre	aero_ise_dept	NONE	FOUND	320	2	CONFIRMED_STEP_FREE	path_028,path_011
+health_centre	aero_ise_dept	AVOID_KNOWN_NO	FOUND	320	2	CONFIRMED_STEP_FREE	path_028,path_011
+health_centre	aero_ise_dept	CONFIRMED_ONLY	FOUND	320	2	CONFIRMED_STEP_FREE	path_028,path_011
+health_centre	mv_hostel	NONE	FOUND	570	3	NOT_STEP_FREE	path_028,path_011,path_021
+health_centre	mv_hostel	AVOID_KNOWN_NO	FOUND	700	4	POSSIBLY_STEP_FREE	path_028,path_011,path_026,path_022
+health_centre	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+health_centre	chamundi_hostel	NONE	FOUND	620	3	POSSIBLY_STEP_FREE	path_028,path_011,path_026
+health_centre	chamundi_hostel	AVOID_KNOWN_NO	FOUND	620	3	POSSIBLY_STEP_FREE	path_028,path_011,path_026
+health_centre	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+health_centre	dj_hostel	NONE	FOUND	670	4	NOT_STEP_FREE	path_028,path_011,path_021,path_023
+health_centre	dj_hostel	AVOID_KNOWN_NO	FOUND	750	4	POSSIBLY_STEP_FREE	path_028,path_011,path_033,path_024
+health_centre	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+health_centre	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+health_centre	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+health_centre	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+eee_dept	main_gate	NONE	FOUND	230	2	CONFIRMED_STEP_FREE	path_003,path_001
+eee_dept	main_gate	AVOID_KNOWN_NO	FOUND	230	2	CONFIRMED_STEP_FREE	path_003,path_001
+eee_dept	main_gate	CONFIRMED_ONLY	FOUND	230	2	CONFIRMED_STEP_FREE	path_003,path_001
+eee_dept	back_gate	NONE	FOUND	840	5	NOT_STEP_FREE	path_006,path_005,path_008,path_011,path_033
+eee_dept	back_gate	AVOID_KNOWN_NO	FOUND	940	5	POSSIBLY_STEP_FREE	path_027,path_009,path_008,path_011,path_033
+eee_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+eee_dept	civil_dept	NONE	FOUND	180	1	CONFIRMED_STEP_FREE	path_003
+eee_dept	civil_dept	AVOID_KNOWN_NO	FOUND	180	1	CONFIRMED_STEP_FREE	path_003
+eee_dept	civil_dept	CONFIRMED_ONLY	FOUND	180	1	CONFIRMED_STEP_FREE	path_003
+eee_dept	cse_dept	NONE	FOUND	150	1	NOT_STEP_FREE	path_006
+eee_dept	cse_dept	AVOID_KNOWN_NO	FOUND	380	2	CONFIRMED_STEP_FREE	path_003,path_002
+eee_dept	cse_dept	CONFIRMED_ONLY	FOUND	380	2	CONFIRMED_STEP_FREE	path_003,path_002
+eee_dept	health_centre	NONE	FOUND	250	2	NOT_STEP_FREE	path_006,path_004
+eee_dept	health_centre	AVOID_KNOWN_NO	FOUND	480	3	POSSIBLY_STEP_FREE	path_003,path_002,path_004
+eee_dept	health_centre	CONFIRMED_ONLY	FOUND	670	4	CONFIRMED_STEP_FREE	path_027,path_009,path_008,path_028
+eee_dept	eee_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+eee_dept	eee_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+eee_dept	eee_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+eee_dept	ece_dept	NONE	FOUND	130	1	CONFIRMED_STEP_FREE	path_007
+eee_dept	ece_dept	AVOID_KNOWN_NO	FOUND	130	1	CONFIRMED_STEP_FREE	path_007
+eee_dept	ece_dept	CONFIRMED_ONLY	FOUND	130	1	CONFIRMED_STEP_FREE	path_007
+eee_dept	krishna_hostel	NONE	FOUND	270	2	NOT_STEP_FREE	path_006,path_005
+eee_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	370	2	CONFIRMED_STEP_FREE	path_027,path_009
+eee_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	370	2	CONFIRMED_STEP_FREE	path_027,path_009
+eee_dept	iem_dept	NONE	FOUND	220	1	CONFIRMED_STEP_FREE	path_027
+eee_dept	iem_dept	AVOID_KNOWN_NO	FOUND	220	1	CONFIRMED_STEP_FREE	path_027
+eee_dept	iem_dept	CONFIRMED_ONLY	FOUND	220	1	CONFIRMED_STEP_FREE	path_027
+eee_dept	quadrangle	NONE	FOUND	320	2	CONFIRMED_STEP_FREE	path_027,path_013
+eee_dept	quadrangle	AVOID_KNOWN_NO	FOUND	320	2	CONFIRMED_STEP_FREE	path_027,path_013
+eee_dept	quadrangle	CONFIRMED_ONLY	FOUND	320	2	CONFIRMED_STEP_FREE	path_027,path_013
+eee_dept	admin_block	NONE	FOUND	330	2	CONFIRMED_STEP_FREE	path_007,path_020
+eee_dept	admin_block	AVOID_KNOWN_NO	FOUND	330	2	CONFIRMED_STEP_FREE	path_007,path_020
+eee_dept	admin_block	CONFIRMED_ONLY	FOUND	330	2	CONFIRMED_STEP_FREE	path_007,path_020
+eee_dept	mech_dept	NONE	FOUND	430	3	CONFIRMED_STEP_FREE	path_007,path_020,path_014
+eee_dept	mech_dept	AVOID_KNOWN_NO	FOUND	430	3	CONFIRMED_STEP_FREE	path_007,path_020,path_014
+eee_dept	mech_dept	CONFIRMED_ONLY	FOUND	430	3	CONFIRMED_STEP_FREE	path_007,path_020,path_014
+eee_dept	dth	NONE	FOUND	410	3	CONFIRMED_STEP_FREE	path_007,path_020,path_015
+eee_dept	dth	AVOID_KNOWN_NO	FOUND	410	3	CONFIRMED_STEP_FREE	path_007,path_020,path_015
+eee_dept	dth	CONFIRMED_ONLY	FOUND	410	3	CONFIRMED_STEP_FREE	path_007,path_020,path_015
+eee_dept	main_canteen	NONE	FOUND	440	3	CONFIRMED_STEP_FREE	path_027,path_013,path_016
+eee_dept	main_canteen	AVOID_KNOWN_NO	FOUND	440	3	CONFIRMED_STEP_FREE	path_027,path_013,path_016
+eee_dept	main_canteen	CONFIRMED_ONLY	FOUND	440	3	CONFIRMED_STEP_FREE	path_027,path_013,path_016
+eee_dept	library	NONE	FOUND	430	3	CONFIRMED_STEP_FREE	path_027,path_013,path_034
+eee_dept	library	AVOID_KNOWN_NO	FOUND	430	3	CONFIRMED_STEP_FREE	path_027,path_013,path_034
+eee_dept	library	CONFIRMED_ONLY	FOUND	430	3	CONFIRMED_STEP_FREE	path_027,path_013,path_034
+eee_dept	chemical_dept	NONE	FOUND	520	4	CONFIRMED_STEP_FREE	path_027,path_013,path_034,path_019
+eee_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	520	4	CONFIRMED_STEP_FREE	path_027,path_013,path_034,path_019
+eee_dept	chemical_dept	CONFIRMED_ONLY	FOUND	520	4	CONFIRMED_STEP_FREE	path_027,path_013,path_034,path_019
+eee_dept	et_dept	NONE	FOUND	540	4	POSSIBLY_STEP_FREE	path_027,path_013,path_016,path_018
+eee_dept	et_dept	AVOID_KNOWN_NO	FOUND	540	4	POSSIBLY_STEP_FREE	path_027,path_013,path_016,path_018
+eee_dept	et_dept	CONFIRMED_ONLY	FOUND	630	5	CONFIRMED_STEP_FREE	path_027,path_013,path_034,path_019,path_031
+eee_dept	cauvery_hostel	NONE	FOUND	370	3	NOT_STEP_FREE	path_006,path_005,path_008
+eee_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	470	3	CONFIRMED_STEP_FREE	path_027,path_009,path_008
+eee_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	470	3	CONFIRMED_STEP_FREE	path_027,path_009,path_008
+eee_dept	maths_dept	NONE	FOUND	450	4	NOT_STEP_FREE	path_006,path_005,path_008,path_010
+eee_dept	maths_dept	AVOID_KNOWN_NO	FOUND	550	4	CONFIRMED_STEP_FREE	path_027,path_009,path_008,path_010
+eee_dept	maths_dept	CONFIRMED_ONLY	FOUND	550	4	CONFIRMED_STEP_FREE	path_027,path_009,path_008,path_010
+eee_dept	aero_ise_dept	NONE	FOUND	490	4	NOT_STEP_FREE	path_006,path_005,path_008,path_011
+eee_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	590	4	CONFIRMED_STEP_FREE	path_027,path_009,path_008,path_011
+eee_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	590	4	CONFIRMED_STEP_FREE	path_027,path_009,path_008,path_011
+eee_dept	mv_hostel	NONE	FOUND	740	5	NOT_STEP_FREE	path_006,path_005,path_008,path_011,path_021
+eee_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	970	6	POSSIBLY_STEP_FREE	path_027,path_009,path_008,path_011,path_026,path_022
+eee_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+eee_dept	chamundi_hostel	NONE	FOUND	790	5	NOT_STEP_FREE	path_006,path_005,path_008,path_011,path_026
+eee_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	890	5	POSSIBLY_STEP_FREE	path_027,path_009,path_008,path_011,path_026
+eee_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+eee_dept	dj_hostel	NONE	FOUND	840	6	NOT_STEP_FREE	path_006,path_005,path_008,path_011,path_021,path_023
+eee_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	1020	6	POSSIBLY_STEP_FREE	path_027,path_009,path_008,path_011,path_033,path_024
+eee_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+eee_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+eee_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+eee_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+ece_dept	main_gate	NONE	FOUND	280	1	CONFIRMED_STEP_FREE	path_032
+ece_dept	main_gate	AVOID_KNOWN_NO	FOUND	280	1	CONFIRMED_STEP_FREE	path_032
+ece_dept	main_gate	CONFIRMED_ONLY	FOUND	280	1	CONFIRMED_STEP_FREE	path_032
+ece_dept	back_gate	NONE	FOUND	970	6	NOT_STEP_FREE	path_007,path_006,path_005,path_008,path_011,path_033
+ece_dept	back_gate	AVOID_KNOWN_NO	FOUND	1070	6	POSSIBLY_STEP_FREE	path_007,path_027,path_009,path_008,path_011,path_033
+ece_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+ece_dept	civil_dept	NONE	FOUND	310	2	CONFIRMED_STEP_FREE	path_007,path_003
+ece_dept	civil_dept	AVOID_KNOWN_NO	FOUND	310	2	CONFIRMED_STEP_FREE	path_007,path_003
+ece_dept	civil_dept	CONFIRMED_ONLY	FOUND	310	2	CONFIRMED_STEP_FREE	path_007,path_003
+ece_dept	cse_dept	NONE	FOUND	280	2	NOT_STEP_FREE	path_007,path_006
+ece_dept	cse_dept	AVOID_KNOWN_NO	FOUND	510	3	CONFIRMED_STEP_FREE	path_007,path_003,path_002
+ece_dept	cse_dept	CONFIRMED_ONLY	FOUND	510	3	CONFIRMED_STEP_FREE	path_007,path_003,path_002
+ece_dept	health_centre	NONE	FOUND	380	3	NOT_STEP_FREE	path_007,path_006,path_004
+ece_dept	health_centre	AVOID_KNOWN_NO	FOUND	610	4	POSSIBLY_STEP_FREE	path_007,path_003,path_002,path_004
+ece_dept	health_centre	CONFIRMED_ONLY	FOUND	800	5	CONFIRMED_STEP_FREE	path_007,path_027,path_009,path_008,path_028
+ece_dept	eee_dept	NONE	FOUND	130	1	CONFIRMED_STEP_FREE	path_007
+ece_dept	eee_dept	AVOID_KNOWN_NO	FOUND	130	1	CONFIRMED_STEP_FREE	path_007
+ece_dept	eee_dept	CONFIRMED_ONLY	FOUND	130	1	CONFIRMED_STEP_FREE	path_007
+ece_dept	ece_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+ece_dept	ece_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+ece_dept	ece_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+ece_dept	krishna_hostel	NONE	FOUND	400	3	NOT_STEP_FREE	path_007,path_006,path_005
+ece_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	500	3	CONFIRMED_STEP_FREE	path_007,path_027,path_009
+ece_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	500	3	CONFIRMED_STEP_FREE	path_007,path_027,path_009
+ece_dept	iem_dept	NONE	FOUND	350	2	CONFIRMED_STEP_FREE	path_007,path_027
+ece_dept	iem_dept	AVOID_KNOWN_NO	FOUND	350	2	CONFIRMED_STEP_FREE	path_007,path_027
+ece_dept	iem_dept	CONFIRMED_ONLY	FOUND	350	2	CONFIRMED_STEP_FREE	path_007,path_027
+ece_dept	quadrangle	NONE	FOUND	450	3	CONFIRMED_STEP_FREE	path_007,path_027,path_013
+ece_dept	quadrangle	AVOID_KNOWN_NO	FOUND	450	3	CONFIRMED_STEP_FREE	path_007,path_027,path_013
+ece_dept	quadrangle	CONFIRMED_ONLY	FOUND	450	3	CONFIRMED_STEP_FREE	path_007,path_027,path_013
+ece_dept	admin_block	NONE	FOUND	200	1	CONFIRMED_STEP_FREE	path_020
+ece_dept	admin_block	AVOID_KNOWN_NO	FOUND	200	1	CONFIRMED_STEP_FREE	path_020
+ece_dept	admin_block	CONFIRMED_ONLY	FOUND	200	1	CONFIRMED_STEP_FREE	path_020
+ece_dept	mech_dept	NONE	FOUND	300	2	CONFIRMED_STEP_FREE	path_020,path_014
+ece_dept	mech_dept	AVOID_KNOWN_NO	FOUND	300	2	CONFIRMED_STEP_FREE	path_020,path_014
+ece_dept	mech_dept	CONFIRMED_ONLY	FOUND	300	2	CONFIRMED_STEP_FREE	path_020,path_014
+ece_dept	dth	NONE	FOUND	280	2	CONFIRMED_STEP_FREE	path_020,path_015
+ece_dept	dth	AVOID_KNOWN_NO	FOUND	280	2	CONFIRMED_STEP_FREE	path_020,path_015
+ece_dept	dth	CONFIRMED_ONLY	FOUND	280	2	CONFIRMED_STEP_FREE	path_020,path_015
+ece_dept	main_canteen	NONE	FOUND	570	4	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_016
+ece_dept	main_canteen	AVOID_KNOWN_NO	FOUND	570	4	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_016
+ece_dept	main_canteen	CONFIRMED_ONLY	FOUND	570	4	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_016
+ece_dept	library	NONE	FOUND	560	4	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_034
+ece_dept	library	AVOID_KNOWN_NO	FOUND	560	4	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_034
+ece_dept	library	CONFIRMED_ONLY	FOUND	560	4	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_034
+ece_dept	chemical_dept	NONE	FOUND	650	5	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_034,path_019
+ece_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	650	5	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_034,path_019
+ece_dept	chemical_dept	CONFIRMED_ONLY	FOUND	650	5	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_034,path_019
+ece_dept	et_dept	NONE	FOUND	670	5	POSSIBLY_STEP_FREE	path_007,path_027,path_013,path_016,path_018
+ece_dept	et_dept	AVOID_KNOWN_NO	FOUND	670	5	POSSIBLY_STEP_FREE	path_007,path_027,path_013,path_016,path_018
+ece_dept	et_dept	CONFIRMED_ONLY	FOUND	760	6	CONFIRMED_STEP_FREE	path_007,path_027,path_013,path_034,path_019,path_031
+ece_dept	cauvery_hostel	NONE	FOUND	500	4	NOT_STEP_FREE	path_007,path_006,path_005,path_008
+ece_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	600	4	CONFIRMED_STEP_FREE	path_007,path_027,path_009,path_008
+ece_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	600	4	CONFIRMED_STEP_FREE	path_007,path_027,path_009,path_008
+ece_dept	maths_dept	NONE	FOUND	580	5	NOT_STEP_FREE	path_007,path_006,path_005,path_008,path_010
+ece_dept	maths_dept	AVOID_KNOWN_NO	FOUND	680	5	CONFIRMED_STEP_FREE	path_007,path_027,path_009,path_008,path_010
+ece_dept	maths_dept	CONFIRMED_ONLY	FOUND	680	5	CONFIRMED_STEP_FREE	path_007,path_027,path_009,path_008,path_010
+ece_dept	aero_ise_dept	NONE	FOUND	620	5	NOT_STEP_FREE	path_007,path_006,path_005,path_008,path_011
+ece_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	720	5	CONFIRMED_STEP_FREE	path_007,path_027,path_009,path_008,path_011
+ece_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	720	5	CONFIRMED_STEP_FREE	path_007,path_027,path_009,path_008,path_011
+ece_dept	mv_hostel	NONE	FOUND	870	6	NOT_STEP_FREE	path_007,path_006,path_005,path_008,path_011,path_021
+ece_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	1100	7	POSSIBLY_STEP_FREE	path_007,path_027,path_009,path_008,path_011,path_026,path_022
+ece_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+ece_dept	chamundi_hostel	NONE	FOUND	920	6	NOT_STEP_FREE	path_007,path_006,path_005,path_008,path_011,path_026
+ece_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	1020	6	POSSIBLY_STEP_FREE	path_007,path_027,path_009,path_008,path_011,path_026
+ece_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+ece_dept	dj_hostel	NONE	FOUND	970	7	NOT_STEP_FREE	path_007,path_006,path_005,path_008,path_011,path_021,path_023
+ece_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	1150	7	POSSIBLY_STEP_FREE	path_007,path_027,path_009,path_008,path_011,path_033,path_024
+ece_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+ece_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+ece_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+ece_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+krishna_hostel	main_gate	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_005,path_002,path_001
+krishna_hostel	main_gate	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_005,path_002,path_001
+krishna_hostel	main_gate	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_005,path_002,path_001
+krishna_hostel	back_gate	NONE	FOUND	570	3	POSSIBLY_STEP_FREE	path_008,path_011,path_033
+krishna_hostel	back_gate	AVOID_KNOWN_NO	FOUND	570	3	POSSIBLY_STEP_FREE	path_008,path_011,path_033
+krishna_hostel	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+krishna_hostel	civil_dept	NONE	FOUND	320	2	CONFIRMED_STEP_FREE	path_005,path_002
+krishna_hostel	civil_dept	AVOID_KNOWN_NO	FOUND	320	2	CONFIRMED_STEP_FREE	path_005,path_002
+krishna_hostel	civil_dept	CONFIRMED_ONLY	FOUND	320	2	CONFIRMED_STEP_FREE	path_005,path_002
+krishna_hostel	cse_dept	NONE	FOUND	120	1	CONFIRMED_STEP_FREE	path_005
+krishna_hostel	cse_dept	AVOID_KNOWN_NO	FOUND	120	1	CONFIRMED_STEP_FREE	path_005
+krishna_hostel	cse_dept	CONFIRMED_ONLY	FOUND	120	1	CONFIRMED_STEP_FREE	path_005
+krishna_hostel	health_centre	NONE	FOUND	220	2	POSSIBLY_STEP_FREE	path_005,path_004
+krishna_hostel	health_centre	AVOID_KNOWN_NO	FOUND	220	2	POSSIBLY_STEP_FREE	path_005,path_004
+krishna_hostel	health_centre	CONFIRMED_ONLY	FOUND	300	2	CONFIRMED_STEP_FREE	path_008,path_028
+krishna_hostel	eee_dept	NONE	FOUND	270	2	NOT_STEP_FREE	path_005,path_006
+krishna_hostel	eee_dept	AVOID_KNOWN_NO	FOUND	370	2	CONFIRMED_STEP_FREE	path_009,path_027
+krishna_hostel	eee_dept	CONFIRMED_ONLY	FOUND	370	2	CONFIRMED_STEP_FREE	path_009,path_027
+krishna_hostel	ece_dept	NONE	FOUND	400	3	NOT_STEP_FREE	path_005,path_006,path_007
+krishna_hostel	ece_dept	AVOID_KNOWN_NO	FOUND	500	3	CONFIRMED_STEP_FREE	path_009,path_012,path_020
+krishna_hostel	ece_dept	CONFIRMED_ONLY	FOUND	500	3	CONFIRMED_STEP_FREE	path_009,path_012,path_020
+krishna_hostel	krishna_hostel	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+krishna_hostel	krishna_hostel	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+krishna_hostel	krishna_hostel	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+krishna_hostel	iem_dept	NONE	FOUND	150	1	CONFIRMED_STEP_FREE	path_009
+krishna_hostel	iem_dept	AVOID_KNOWN_NO	FOUND	150	1	CONFIRMED_STEP_FREE	path_009
+krishna_hostel	iem_dept	CONFIRMED_ONLY	FOUND	150	1	CONFIRMED_STEP_FREE	path_009
+krishna_hostel	quadrangle	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_009,path_013
+krishna_hostel	quadrangle	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_009,path_013
+krishna_hostel	quadrangle	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_009,path_013
+krishna_hostel	admin_block	NONE	FOUND	300	2	CONFIRMED_STEP_FREE	path_009,path_012
+krishna_hostel	admin_block	AVOID_KNOWN_NO	FOUND	300	2	CONFIRMED_STEP_FREE	path_009,path_012
+krishna_hostel	admin_block	CONFIRMED_ONLY	FOUND	300	2	CONFIRMED_STEP_FREE	path_009,path_012
+krishna_hostel	mech_dept	NONE	FOUND	400	3	CONFIRMED_STEP_FREE	path_009,path_012,path_014
+krishna_hostel	mech_dept	AVOID_KNOWN_NO	FOUND	400	3	CONFIRMED_STEP_FREE	path_009,path_012,path_014
+krishna_hostel	mech_dept	CONFIRMED_ONLY	FOUND	400	3	CONFIRMED_STEP_FREE	path_009,path_012,path_014
+krishna_hostel	dth	NONE	FOUND	380	3	CONFIRMED_STEP_FREE	path_009,path_012,path_015
+krishna_hostel	dth	AVOID_KNOWN_NO	FOUND	380	3	CONFIRMED_STEP_FREE	path_009,path_012,path_015
+krishna_hostel	dth	CONFIRMED_ONLY	FOUND	380	3	CONFIRMED_STEP_FREE	path_009,path_012,path_015
+krishna_hostel	main_canteen	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_009,path_013,path_016
+krishna_hostel	main_canteen	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_009,path_013,path_016
+krishna_hostel	main_canteen	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_009,path_013,path_016
+krishna_hostel	library	NONE	FOUND	360	3	CONFIRMED_STEP_FREE	path_009,path_013,path_034
+krishna_hostel	library	AVOID_KNOWN_NO	FOUND	360	3	CONFIRMED_STEP_FREE	path_009,path_013,path_034
+krishna_hostel	library	CONFIRMED_ONLY	FOUND	360	3	CONFIRMED_STEP_FREE	path_009,path_013,path_034
+krishna_hostel	chemical_dept	NONE	FOUND	450	4	CONFIRMED_STEP_FREE	path_009,path_013,path_034,path_019
+krishna_hostel	chemical_dept	AVOID_KNOWN_NO	FOUND	450	4	CONFIRMED_STEP_FREE	path_009,path_013,path_034,path_019
+krishna_hostel	chemical_dept	CONFIRMED_ONLY	FOUND	450	4	CONFIRMED_STEP_FREE	path_009,path_013,path_034,path_019
+krishna_hostel	et_dept	NONE	FOUND	420	3	CONFIRMED_STEP_FREE	path_008,path_011,path_030
+krishna_hostel	et_dept	AVOID_KNOWN_NO	FOUND	420	3	CONFIRMED_STEP_FREE	path_008,path_011,path_030
+krishna_hostel	et_dept	CONFIRMED_ONLY	FOUND	420	3	CONFIRMED_STEP_FREE	path_008,path_011,path_030
+krishna_hostel	cauvery_hostel	NONE	FOUND	100	1	CONFIRMED_STEP_FREE	path_008
+krishna_hostel	cauvery_hostel	AVOID_KNOWN_NO	FOUND	100	1	CONFIRMED_STEP_FREE	path_008
+krishna_hostel	cauvery_hostel	CONFIRMED_ONLY	FOUND	100	1	CONFIRMED_STEP_FREE	path_008
+krishna_hostel	maths_dept	NONE	FOUND	180	2	CONFIRMED_STEP_FREE	path_008,path_010
+krishna_hostel	maths_dept	AVOID_KNOWN_NO	FOUND	180	2	CONFIRMED_STEP_FREE	path_008,path_010
+krishna_hostel	maths_dept	CONFIRMED_ONLY	FOUND	180	2	CONFIRMED_STEP_FREE	path_008,path_010
+krishna_hostel	aero_ise_dept	NONE	FOUND	220	2	CONFIRMED_STEP_FREE	path_008,path_011
+krishna_hostel	aero_ise_dept	AVOID_KNOWN_NO	FOUND	220	2	CONFIRMED_STEP_FREE	path_008,path_011
+krishna_hostel	aero_ise_dept	CONFIRMED_ONLY	FOUND	220	2	CONFIRMED_STEP_FREE	path_008,path_011
+krishna_hostel	mv_hostel	NONE	FOUND	470	3	NOT_STEP_FREE	path_008,path_011,path_021
+krishna_hostel	mv_hostel	AVOID_KNOWN_NO	FOUND	600	4	POSSIBLY_STEP_FREE	path_008,path_011,path_026,path_022
+krishna_hostel	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+krishna_hostel	chamundi_hostel	NONE	FOUND	520	3	POSSIBLY_STEP_FREE	path_008,path_011,path_026
+krishna_hostel	chamundi_hostel	AVOID_KNOWN_NO	FOUND	520	3	POSSIBLY_STEP_FREE	path_008,path_011,path_026
+krishna_hostel	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+krishna_hostel	dj_hostel	NONE	FOUND	570	4	NOT_STEP_FREE	path_008,path_011,path_021,path_023
+krishna_hostel	dj_hostel	AVOID_KNOWN_NO	FOUND	650	4	POSSIBLY_STEP_FREE	path_008,path_011,path_033,path_024
+krishna_hostel	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+krishna_hostel	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+krishna_hostel	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+krishna_hostel	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+iem_dept	main_gate	NONE	FOUND	450	3	CONFIRMED_STEP_FREE	path_027,path_003,path_001
+iem_dept	main_gate	AVOID_KNOWN_NO	FOUND	450	3	CONFIRMED_STEP_FREE	path_027,path_003,path_001
+iem_dept	main_gate	CONFIRMED_ONLY	FOUND	450	3	CONFIRMED_STEP_FREE	path_027,path_003,path_001
+iem_dept	back_gate	NONE	FOUND	720	4	POSSIBLY_STEP_FREE	path_009,path_008,path_011,path_033
+iem_dept	back_gate	AVOID_KNOWN_NO	FOUND	720	4	POSSIBLY_STEP_FREE	path_009,path_008,path_011,path_033
+iem_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+iem_dept	civil_dept	NONE	FOUND	400	2	CONFIRMED_STEP_FREE	path_027,path_003
+iem_dept	civil_dept	AVOID_KNOWN_NO	FOUND	400	2	CONFIRMED_STEP_FREE	path_027,path_003
+iem_dept	civil_dept	CONFIRMED_ONLY	FOUND	400	2	CONFIRMED_STEP_FREE	path_027,path_003
+iem_dept	cse_dept	NONE	FOUND	270	2	CONFIRMED_STEP_FREE	path_009,path_005
+iem_dept	cse_dept	AVOID_KNOWN_NO	FOUND	270	2	CONFIRMED_STEP_FREE	path_009,path_005
+iem_dept	cse_dept	CONFIRMED_ONLY	FOUND	270	2	CONFIRMED_STEP_FREE	path_009,path_005
+iem_dept	health_centre	NONE	FOUND	370	3	POSSIBLY_STEP_FREE	path_009,path_005,path_004
+iem_dept	health_centre	AVOID_KNOWN_NO	FOUND	370	3	POSSIBLY_STEP_FREE	path_009,path_005,path_004
+iem_dept	health_centre	CONFIRMED_ONLY	FOUND	450	3	CONFIRMED_STEP_FREE	path_009,path_008,path_028
+iem_dept	eee_dept	NONE	FOUND	220	1	CONFIRMED_STEP_FREE	path_027
+iem_dept	eee_dept	AVOID_KNOWN_NO	FOUND	220	1	CONFIRMED_STEP_FREE	path_027
+iem_dept	eee_dept	CONFIRMED_ONLY	FOUND	220	1	CONFIRMED_STEP_FREE	path_027
+iem_dept	ece_dept	NONE	FOUND	350	2	CONFIRMED_STEP_FREE	path_012,path_020
+iem_dept	ece_dept	AVOID_KNOWN_NO	FOUND	350	2	CONFIRMED_STEP_FREE	path_012,path_020
+iem_dept	ece_dept	CONFIRMED_ONLY	FOUND	350	2	CONFIRMED_STEP_FREE	path_012,path_020
+iem_dept	krishna_hostel	NONE	FOUND	150	1	CONFIRMED_STEP_FREE	path_009
+iem_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	150	1	CONFIRMED_STEP_FREE	path_009
+iem_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	150	1	CONFIRMED_STEP_FREE	path_009
+iem_dept	iem_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+iem_dept	iem_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+iem_dept	iem_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+iem_dept	quadrangle	NONE	FOUND	100	1	CONFIRMED_STEP_FREE	path_013
+iem_dept	quadrangle	AVOID_KNOWN_NO	FOUND	100	1	CONFIRMED_STEP_FREE	path_013
+iem_dept	quadrangle	CONFIRMED_ONLY	FOUND	100	1	CONFIRMED_STEP_FREE	path_013
+iem_dept	admin_block	NONE	FOUND	150	1	CONFIRMED_STEP_FREE	path_012
+iem_dept	admin_block	AVOID_KNOWN_NO	FOUND	150	1	CONFIRMED_STEP_FREE	path_012
+iem_dept	admin_block	CONFIRMED_ONLY	FOUND	150	1	CONFIRMED_STEP_FREE	path_012
+iem_dept	mech_dept	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_012,path_014
+iem_dept	mech_dept	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_012,path_014
+iem_dept	mech_dept	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_012,path_014
+iem_dept	dth	NONE	FOUND	230	2	CONFIRMED_STEP_FREE	path_012,path_015
+iem_dept	dth	AVOID_KNOWN_NO	FOUND	230	2	CONFIRMED_STEP_FREE	path_012,path_015
+iem_dept	dth	CONFIRMED_ONLY	FOUND	230	2	CONFIRMED_STEP_FREE	path_012,path_015
+iem_dept	main_canteen	NONE	FOUND	220	2	CONFIRMED_STEP_FREE	path_013,path_016
+iem_dept	main_canteen	AVOID_KNOWN_NO	FOUND	220	2	CONFIRMED_STEP_FREE	path_013,path_016
+iem_dept	main_canteen	CONFIRMED_ONLY	FOUND	220	2	CONFIRMED_STEP_FREE	path_013,path_016
+iem_dept	library	NONE	FOUND	210	2	CONFIRMED_STEP_FREE	path_013,path_034
+iem_dept	library	AVOID_KNOWN_NO	FOUND	210	2	CONFIRMED_STEP_FREE	path_013,path_034
+iem_dept	library	CONFIRMED_ONLY	FOUND	210	2	CONFIRMED_STEP_FREE	path_013,path_034
+iem_dept	chemical_dept	NONE	FOUND	300	3	CONFIRMED_STEP_FREE	path_013,path_034,path_019
+iem_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	300	3	CONFIRMED_STEP_FREE	path_013,path_034,path_019
+iem_dept	chemical_dept	CONFIRMED_ONLY	FOUND	300	3	CONFIRMED_STEP_FREE	path_013,path_034,path_019
+iem_dept	et_dept	NONE	FOUND	320	3	POSSIBLY_STEP_FREE	path_013,path_016,path_018
+iem_dept	et_dept	AVOID_KNOWN_NO	FOUND	320	3	POSSIBLY_STEP_FREE	path_013,path_016,path_018
+iem_dept	et_dept	CONFIRMED_ONLY	FOUND	410	4	CONFIRMED_STEP_FREE	path_013,path_034,path_019,path_031
+iem_dept	cauvery_hostel	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_009,path_008
+iem_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_009,path_008
+iem_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_009,path_008
+iem_dept	maths_dept	NONE	FOUND	330	3	CONFIRMED_STEP_FREE	path_009,path_008,path_010
+iem_dept	maths_dept	AVOID_KNOWN_NO	FOUND	330	3	CONFIRMED_STEP_FREE	path_009,path_008,path_010
+iem_dept	maths_dept	CONFIRMED_ONLY	FOUND	330	3	CONFIRMED_STEP_FREE	path_009,path_008,path_010
+iem_dept	aero_ise_dept	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_009,path_008,path_011
+iem_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_009,path_008,path_011
+iem_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_009,path_008,path_011
+iem_dept	mv_hostel	NONE	FOUND	620	4	NOT_STEP_FREE	path_009,path_008,path_011,path_021
+iem_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	750	5	POSSIBLY_STEP_FREE	path_009,path_008,path_011,path_026,path_022
+iem_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+iem_dept	chamundi_hostel	NONE	FOUND	670	4	POSSIBLY_STEP_FREE	path_009,path_008,path_011,path_026
+iem_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	670	4	POSSIBLY_STEP_FREE	path_009,path_008,path_011,path_026
+iem_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+iem_dept	dj_hostel	NONE	FOUND	720	5	NOT_STEP_FREE	path_009,path_008,path_011,path_021,path_023
+iem_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	800	5	POSSIBLY_STEP_FREE	path_009,path_008,path_011,path_033,path_024
+iem_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+iem_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+iem_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+iem_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+quadrangle	main_gate	NONE	FOUND	550	4	CONFIRMED_STEP_FREE	path_013,path_027,path_003,path_001
+quadrangle	main_gate	AVOID_KNOWN_NO	FOUND	550	4	CONFIRMED_STEP_FREE	path_013,path_027,path_003,path_001
+quadrangle	main_gate	CONFIRMED_ONLY	FOUND	550	4	CONFIRMED_STEP_FREE	path_013,path_027,path_003,path_001
+quadrangle	back_gate	NONE	FOUND	770	4	POSSIBLY_STEP_FREE	path_016,path_018,path_030,path_033
+quadrangle	back_gate	AVOID_KNOWN_NO	FOUND	770	4	POSSIBLY_STEP_FREE	path_016,path_018,path_030,path_033
+quadrangle	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+quadrangle	civil_dept	NONE	FOUND	500	3	CONFIRMED_STEP_FREE	path_013,path_027,path_003
+quadrangle	civil_dept	AVOID_KNOWN_NO	FOUND	500	3	CONFIRMED_STEP_FREE	path_013,path_027,path_003
+quadrangle	civil_dept	CONFIRMED_ONLY	FOUND	500	3	CONFIRMED_STEP_FREE	path_013,path_027,path_003
+quadrangle	cse_dept	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_013,path_009,path_005
+quadrangle	cse_dept	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_013,path_009,path_005
+quadrangle	cse_dept	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_013,path_009,path_005
+quadrangle	health_centre	NONE	FOUND	470	4	POSSIBLY_STEP_FREE	path_013,path_009,path_005,path_004
+quadrangle	health_centre	AVOID_KNOWN_NO	FOUND	470	4	POSSIBLY_STEP_FREE	path_013,path_009,path_005,path_004
+quadrangle	health_centre	CONFIRMED_ONLY	FOUND	550	4	CONFIRMED_STEP_FREE	path_013,path_009,path_008,path_028
+quadrangle	eee_dept	NONE	FOUND	320	2	CONFIRMED_STEP_FREE	path_013,path_027
+quadrangle	eee_dept	AVOID_KNOWN_NO	FOUND	320	2	CONFIRMED_STEP_FREE	path_013,path_027
+quadrangle	eee_dept	CONFIRMED_ONLY	FOUND	320	2	CONFIRMED_STEP_FREE	path_013,path_027
+quadrangle	ece_dept	NONE	FOUND	450	3	CONFIRMED_STEP_FREE	path_013,path_012,path_020
+quadrangle	ece_dept	AVOID_KNOWN_NO	FOUND	450	3	CONFIRMED_STEP_FREE	path_013,path_012,path_020
+quadrangle	ece_dept	CONFIRMED_ONLY	FOUND	450	3	CONFIRMED_STEP_FREE	path_013,path_012,path_020
+quadrangle	krishna_hostel	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_013,path_009
+quadrangle	krishna_hostel	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_013,path_009
+quadrangle	krishna_hostel	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_013,path_009
+quadrangle	iem_dept	NONE	FOUND	100	1	CONFIRMED_STEP_FREE	path_013
+quadrangle	iem_dept	AVOID_KNOWN_NO	FOUND	100	1	CONFIRMED_STEP_FREE	path_013
+quadrangle	iem_dept	CONFIRMED_ONLY	FOUND	100	1	CONFIRMED_STEP_FREE	path_013
+quadrangle	quadrangle	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+quadrangle	quadrangle	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+quadrangle	quadrangle	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+quadrangle	admin_block	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_013,path_012
+quadrangle	admin_block	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_013,path_012
+quadrangle	admin_block	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_013,path_012
+quadrangle	mech_dept	NONE	FOUND	350	3	CONFIRMED_STEP_FREE	path_013,path_012,path_014
+quadrangle	mech_dept	AVOID_KNOWN_NO	FOUND	350	3	CONFIRMED_STEP_FREE	path_013,path_012,path_014
+quadrangle	mech_dept	CONFIRMED_ONLY	FOUND	350	3	CONFIRMED_STEP_FREE	path_013,path_012,path_014
+quadrangle	dth	NONE	FOUND	330	3	CONFIRMED_STEP_FREE	path_013,path_012,path_015
+quadrangle	dth	AVOID_KNOWN_NO	FOUND	330	3	CONFIRMED_STEP_FREE	path_013,path_012,path_015
+quadrangle	dth	CONFIRMED_ONLY	FOUND	330	3	CONFIRMED_STEP_FREE	path_013,path_012,path_015
+quadrangle	main_canteen	NONE	FOUND	120	1	CONFIRMED_STEP_FREE	path_016
+quadrangle	main_canteen	AVOID_KNOWN_NO	FOUND	120	1	CONFIRMED_STEP_FREE	path_016
+quadrangle	main_canteen	CONFIRMED_ONLY	FOUND	120	1	CONFIRMED_STEP_FREE	path_016
+quadrangle	library	NONE	FOUND	110	1	CONFIRMED_STEP_FREE	path_034
+quadrangle	library	AVOID_KNOWN_NO	FOUND	110	1	CONFIRMED_STEP_FREE	path_034
+quadrangle	library	CONFIRMED_ONLY	FOUND	110	1	CONFIRMED_STEP_FREE	path_034
+quadrangle	chemical_dept	NONE	FOUND	200	2	CONFIRMED_STEP_FREE	path_034,path_019
+quadrangle	chemical_dept	AVOID_KNOWN_NO	FOUND	200	2	CONFIRMED_STEP_FREE	path_034,path_019
+quadrangle	chemical_dept	CONFIRMED_ONLY	FOUND	200	2	CONFIRMED_STEP_FREE	path_034,path_019
+quadrangle	et_dept	NONE	FOUND	220	2	POSSIBLY_STEP_FREE	path_016,path_018
+quadrangle	et_dept	AVOID_KNOWN_NO	FOUND	220	2	POSSIBLY_STEP_FREE	path_016,path_018
+quadrangle	et_dept	CONFIRMED_ONLY	FOUND	310	3	CONFIRMED_STEP_FREE	path_034,path_019,path_031
+quadrangle	cauvery_hostel	NONE	FOUND	350	3	CONFIRMED_STEP_FREE	path_013,path_009,path_008
+quadrangle	cauvery_hostel	AVOID_KNOWN_NO	FOUND	350	3	CONFIRMED_STEP_FREE	path_013,path_009,path_008
+quadrangle	cauvery_hostel	CONFIRMED_ONLY	FOUND	350	3	CONFIRMED_STEP_FREE	path_013,path_009,path_008
+quadrangle	maths_dept	NONE	FOUND	430	4	CONFIRMED_STEP_FREE	path_013,path_009,path_008,path_010
+quadrangle	maths_dept	AVOID_KNOWN_NO	FOUND	430	4	CONFIRMED_STEP_FREE	path_013,path_009,path_008,path_010
+quadrangle	maths_dept	CONFIRMED_ONLY	FOUND	430	4	CONFIRMED_STEP_FREE	path_013,path_009,path_008,path_010
+quadrangle	aero_ise_dept	NONE	FOUND	420	3	POSSIBLY_STEP_FREE	path_016,path_018,path_030
+quadrangle	aero_ise_dept	AVOID_KNOWN_NO	FOUND	420	3	POSSIBLY_STEP_FREE	path_016,path_018,path_030
+quadrangle	aero_ise_dept	CONFIRMED_ONLY	FOUND	470	4	CONFIRMED_STEP_FREE	path_013,path_009,path_008,path_011
+quadrangle	mv_hostel	NONE	FOUND	670	4	NOT_STEP_FREE	path_016,path_018,path_030,path_021
+quadrangle	mv_hostel	AVOID_KNOWN_NO	FOUND	800	5	POSSIBLY_STEP_FREE	path_016,path_018,path_030,path_026,path_022
+quadrangle	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+quadrangle	chamundi_hostel	NONE	FOUND	720	4	POSSIBLY_STEP_FREE	path_016,path_018,path_030,path_026
+quadrangle	chamundi_hostel	AVOID_KNOWN_NO	FOUND	720	4	POSSIBLY_STEP_FREE	path_016,path_018,path_030,path_026
+quadrangle	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+quadrangle	dj_hostel	NONE	FOUND	770	5	NOT_STEP_FREE	path_016,path_018,path_030,path_021,path_023
+quadrangle	dj_hostel	AVOID_KNOWN_NO	FOUND	850	5	POSSIBLY_STEP_FREE	path_016,path_018,path_030,path_033,path_024
+quadrangle	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+quadrangle	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+quadrangle	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+quadrangle	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+admin_block	main_gate	NONE	FOUND	480	2	CONFIRMED_STEP_FREE	path_020,path_032
+admin_block	main_gate	AVOID_KNOWN_NO	FOUND	480	2	CONFIRMED_STEP_FREE	path_020,path_032
+admin_block	main_gate	CONFIRMED_ONLY	FOUND	480	2	CONFIRMED_STEP_FREE	path_020,path_032
+admin_block	back_gate	NONE	FOUND	870	5	POSSIBLY_STEP_FREE	path_012,path_009,path_008,path_011,path_033
+admin_block	back_gate	AVOID_KNOWN_NO	FOUND	870	5	POSSIBLY_STEP_FREE	path_012,path_009,path_008,path_011,path_033
+admin_block	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+admin_block	civil_dept	NONE	FOUND	510	3	CONFIRMED_STEP_FREE	path_020,path_007,path_003
+admin_block	civil_dept	AVOID_KNOWN_NO	FOUND	510	3	CONFIRMED_STEP_FREE	path_020,path_007,path_003
+admin_block	civil_dept	CONFIRMED_ONLY	FOUND	510	3	CONFIRMED_STEP_FREE	path_020,path_007,path_003
+admin_block	cse_dept	NONE	FOUND	420	3	CONFIRMED_STEP_FREE	path_012,path_009,path_005
+admin_block	cse_dept	AVOID_KNOWN_NO	FOUND	420	3	CONFIRMED_STEP_FREE	path_012,path_009,path_005
+admin_block	cse_dept	CONFIRMED_ONLY	FOUND	420	3	CONFIRMED_STEP_FREE	path_012,path_009,path_005
+admin_block	health_centre	NONE	FOUND	520	4	POSSIBLY_STEP_FREE	path_012,path_009,path_005,path_004
+admin_block	health_centre	AVOID_KNOWN_NO	FOUND	520	4	POSSIBLY_STEP_FREE	path_012,path_009,path_005,path_004
+admin_block	health_centre	CONFIRMED_ONLY	FOUND	600	4	CONFIRMED_STEP_FREE	path_012,path_009,path_008,path_028
+admin_block	eee_dept	NONE	FOUND	330	2	CONFIRMED_STEP_FREE	path_020,path_007
+admin_block	eee_dept	AVOID_KNOWN_NO	FOUND	330	2	CONFIRMED_STEP_FREE	path_020,path_007
+admin_block	eee_dept	CONFIRMED_ONLY	FOUND	330	2	CONFIRMED_STEP_FREE	path_020,path_007
+admin_block	ece_dept	NONE	FOUND	200	1	CONFIRMED_STEP_FREE	path_020
+admin_block	ece_dept	AVOID_KNOWN_NO	FOUND	200	1	CONFIRMED_STEP_FREE	path_020
+admin_block	ece_dept	CONFIRMED_ONLY	FOUND	200	1	CONFIRMED_STEP_FREE	path_020
+admin_block	krishna_hostel	NONE	FOUND	300	2	CONFIRMED_STEP_FREE	path_012,path_009
+admin_block	krishna_hostel	AVOID_KNOWN_NO	FOUND	300	2	CONFIRMED_STEP_FREE	path_012,path_009
+admin_block	krishna_hostel	CONFIRMED_ONLY	FOUND	300	2	CONFIRMED_STEP_FREE	path_012,path_009
+admin_block	iem_dept	NONE	FOUND	150	1	CONFIRMED_STEP_FREE	path_012
+admin_block	iem_dept	AVOID_KNOWN_NO	FOUND	150	1	CONFIRMED_STEP_FREE	path_012
+admin_block	iem_dept	CONFIRMED_ONLY	FOUND	150	1	CONFIRMED_STEP_FREE	path_012
+admin_block	quadrangle	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_012,path_013
+admin_block	quadrangle	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_012,path_013
+admin_block	quadrangle	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_012,path_013
+admin_block	admin_block	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+admin_block	admin_block	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+admin_block	admin_block	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+admin_block	mech_dept	NONE	FOUND	100	1	CONFIRMED_STEP_FREE	path_014
+admin_block	mech_dept	AVOID_KNOWN_NO	FOUND	100	1	CONFIRMED_STEP_FREE	path_014
+admin_block	mech_dept	CONFIRMED_ONLY	FOUND	100	1	CONFIRMED_STEP_FREE	path_014
+admin_block	dth	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_015
+admin_block	dth	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_015
+admin_block	dth	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_015
+admin_block	main_canteen	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_012,path_013,path_016
+admin_block	main_canteen	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_012,path_013,path_016
+admin_block	main_canteen	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_012,path_013,path_016
+admin_block	library	NONE	FOUND	360	3	CONFIRMED_STEP_FREE	path_012,path_013,path_034
+admin_block	library	AVOID_KNOWN_NO	FOUND	360	3	CONFIRMED_STEP_FREE	path_012,path_013,path_034
+admin_block	library	CONFIRMED_ONLY	FOUND	360	3	CONFIRMED_STEP_FREE	path_012,path_013,path_034
+admin_block	chemical_dept	NONE	FOUND	450	4	CONFIRMED_STEP_FREE	path_012,path_013,path_034,path_019
+admin_block	chemical_dept	AVOID_KNOWN_NO	FOUND	450	4	CONFIRMED_STEP_FREE	path_012,path_013,path_034,path_019
+admin_block	chemical_dept	CONFIRMED_ONLY	FOUND	450	4	CONFIRMED_STEP_FREE	path_012,path_013,path_034,path_019
+admin_block	et_dept	NONE	FOUND	470	4	POSSIBLY_STEP_FREE	path_012,path_013,path_016,path_018
+admin_block	et_dept	AVOID_KNOWN_NO	FOUND	470	4	POSSIBLY_STEP_FREE	path_012,path_013,path_016,path_018
+admin_block	et_dept	CONFIRMED_ONLY	FOUND	560	5	CONFIRMED_STEP_FREE	path_012,path_013,path_034,path_019,path_031
+admin_block	cauvery_hostel	NONE	FOUND	400	3	CONFIRMED_STEP_FREE	path_012,path_009,path_008
+admin_block	cauvery_hostel	AVOID_KNOWN_NO	FOUND	400	3	CONFIRMED_STEP_FREE	path_012,path_009,path_008
+admin_block	cauvery_hostel	CONFIRMED_ONLY	FOUND	400	3	CONFIRMED_STEP_FREE	path_012,path_009,path_008
+admin_block	maths_dept	NONE	FOUND	480	4	CONFIRMED_STEP_FREE	path_012,path_009,path_008,path_010
+admin_block	maths_dept	AVOID_KNOWN_NO	FOUND	480	4	CONFIRMED_STEP_FREE	path_012,path_009,path_008,path_010
+admin_block	maths_dept	CONFIRMED_ONLY	FOUND	480	4	CONFIRMED_STEP_FREE	path_012,path_009,path_008,path_010
+admin_block	aero_ise_dept	NONE	FOUND	520	4	CONFIRMED_STEP_FREE	path_012,path_009,path_008,path_011
+admin_block	aero_ise_dept	AVOID_KNOWN_NO	FOUND	520	4	CONFIRMED_STEP_FREE	path_012,path_009,path_008,path_011
+admin_block	aero_ise_dept	CONFIRMED_ONLY	FOUND	520	4	CONFIRMED_STEP_FREE	path_012,path_009,path_008,path_011
+admin_block	mv_hostel	NONE	FOUND	770	5	NOT_STEP_FREE	path_012,path_009,path_008,path_011,path_021
+admin_block	mv_hostel	AVOID_KNOWN_NO	FOUND	900	6	POSSIBLY_STEP_FREE	path_012,path_009,path_008,path_011,path_026,path_022
+admin_block	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+admin_block	chamundi_hostel	NONE	FOUND	820	5	POSSIBLY_STEP_FREE	path_012,path_009,path_008,path_011,path_026
+admin_block	chamundi_hostel	AVOID_KNOWN_NO	FOUND	820	5	POSSIBLY_STEP_FREE	path_012,path_009,path_008,path_011,path_026
+admin_block	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+admin_block	dj_hostel	NONE	FOUND	870	6	NOT_STEP_FREE	path_012,path_009,path_008,path_011,path_021,path_023
+admin_block	dj_hostel	AVOID_KNOWN_NO	FOUND	950	6	POSSIBLY_STEP_FREE	path_012,path_009,path_008,path_011,path_033,path_024
+admin_block	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+admin_block	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+admin_block	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+admin_block	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+mech_dept	main_gate	NONE	FOUND	580	3	CONFIRMED_STEP_FREE	path_014,path_020,path_032
+mech_dept	main_gate	AVOID_KNOWN_NO	FOUND	580	3	CONFIRMED_STEP_FREE	path_014,path_020,path_032
+mech_dept	main_gate	CONFIRMED_ONLY	FOUND	580	3	CONFIRMED_STEP_FREE	path_014,path_020,path_032
+mech_dept	back_gate	NONE	FOUND	970	6	POSSIBLY_STEP_FREE	path_014,path_012,path_009,path_008,path_011,path_033
+mech_dept	back_gate	AVOID_KNOWN_NO	FOUND	970	6	POSSIBLY_STEP_FREE	path_014,path_012,path_009,path_008,path_011,path_033
+mech_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mech_dept	civil_dept	NONE	FOUND	610	4	CONFIRMED_STEP_FREE	path_014,path_020,path_007,path_003
+mech_dept	civil_dept	AVOID_KNOWN_NO	FOUND	610	4	CONFIRMED_STEP_FREE	path_014,path_020,path_007,path_003
+mech_dept	civil_dept	CONFIRMED_ONLY	FOUND	610	4	CONFIRMED_STEP_FREE	path_014,path_020,path_007,path_003
+mech_dept	cse_dept	NONE	FOUND	520	4	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_005
+mech_dept	cse_dept	AVOID_KNOWN_NO	FOUND	520	4	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_005
+mech_dept	cse_dept	CONFIRMED_ONLY	FOUND	520	4	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_005
+mech_dept	health_centre	NONE	FOUND	620	5	POSSIBLY_STEP_FREE	path_014,path_012,path_009,path_005,path_004
+mech_dept	health_centre	AVOID_KNOWN_NO	FOUND	620	5	POSSIBLY_STEP_FREE	path_014,path_012,path_009,path_005,path_004
+mech_dept	health_centre	CONFIRMED_ONLY	FOUND	700	5	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008,path_028
+mech_dept	eee_dept	NONE	FOUND	430	3	CONFIRMED_STEP_FREE	path_014,path_020,path_007
+mech_dept	eee_dept	AVOID_KNOWN_NO	FOUND	430	3	CONFIRMED_STEP_FREE	path_014,path_020,path_007
+mech_dept	eee_dept	CONFIRMED_ONLY	FOUND	430	3	CONFIRMED_STEP_FREE	path_014,path_020,path_007
+mech_dept	ece_dept	NONE	FOUND	300	2	CONFIRMED_STEP_FREE	path_014,path_020
+mech_dept	ece_dept	AVOID_KNOWN_NO	FOUND	300	2	CONFIRMED_STEP_FREE	path_014,path_020
+mech_dept	ece_dept	CONFIRMED_ONLY	FOUND	300	2	CONFIRMED_STEP_FREE	path_014,path_020
+mech_dept	krishna_hostel	NONE	FOUND	400	3	CONFIRMED_STEP_FREE	path_014,path_012,path_009
+mech_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	400	3	CONFIRMED_STEP_FREE	path_014,path_012,path_009
+mech_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	400	3	CONFIRMED_STEP_FREE	path_014,path_012,path_009
+mech_dept	iem_dept	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_014,path_012
+mech_dept	iem_dept	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_014,path_012
+mech_dept	iem_dept	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_014,path_012
+mech_dept	quadrangle	NONE	FOUND	350	3	CONFIRMED_STEP_FREE	path_014,path_012,path_013
+mech_dept	quadrangle	AVOID_KNOWN_NO	FOUND	350	3	CONFIRMED_STEP_FREE	path_014,path_012,path_013
+mech_dept	quadrangle	CONFIRMED_ONLY	FOUND	350	3	CONFIRMED_STEP_FREE	path_014,path_012,path_013
+mech_dept	admin_block	NONE	FOUND	100	1	CONFIRMED_STEP_FREE	path_014
+mech_dept	admin_block	AVOID_KNOWN_NO	FOUND	100	1	CONFIRMED_STEP_FREE	path_014
+mech_dept	admin_block	CONFIRMED_ONLY	FOUND	100	1	CONFIRMED_STEP_FREE	path_014
+mech_dept	mech_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+mech_dept	mech_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+mech_dept	mech_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+mech_dept	dth	NONE	FOUND	180	2	CONFIRMED_STEP_FREE	path_014,path_015
+mech_dept	dth	AVOID_KNOWN_NO	FOUND	180	2	CONFIRMED_STEP_FREE	path_014,path_015
+mech_dept	dth	CONFIRMED_ONLY	FOUND	180	2	CONFIRMED_STEP_FREE	path_014,path_015
+mech_dept	main_canteen	NONE	FOUND	470	4	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_016
+mech_dept	main_canteen	AVOID_KNOWN_NO	FOUND	470	4	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_016
+mech_dept	main_canteen	CONFIRMED_ONLY	FOUND	470	4	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_016
+mech_dept	library	NONE	FOUND	460	4	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_034
+mech_dept	library	AVOID_KNOWN_NO	FOUND	460	4	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_034
+mech_dept	library	CONFIRMED_ONLY	FOUND	460	4	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_034
+mech_dept	chemical_dept	NONE	FOUND	550	5	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_034,path_019
+mech_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	550	5	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_034,path_019
+mech_dept	chemical_dept	CONFIRMED_ONLY	FOUND	550	5	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_034,path_019
+mech_dept	et_dept	NONE	FOUND	570	5	POSSIBLY_STEP_FREE	path_014,path_012,path_013,path_016,path_018
+mech_dept	et_dept	AVOID_KNOWN_NO	FOUND	570	5	POSSIBLY_STEP_FREE	path_014,path_012,path_013,path_016,path_018
+mech_dept	et_dept	CONFIRMED_ONLY	FOUND	660	6	CONFIRMED_STEP_FREE	path_014,path_012,path_013,path_034,path_019,path_031
+mech_dept	cauvery_hostel	NONE	FOUND	500	4	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008
+mech_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	500	4	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008
+mech_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	500	4	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008
+mech_dept	maths_dept	NONE	FOUND	580	5	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008,path_010
+mech_dept	maths_dept	AVOID_KNOWN_NO	FOUND	580	5	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008,path_010
+mech_dept	maths_dept	CONFIRMED_ONLY	FOUND	580	5	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008,path_010
+mech_dept	aero_ise_dept	NONE	FOUND	620	5	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008,path_011
+mech_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	620	5	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008,path_011
+mech_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	620	5	CONFIRMED_STEP_FREE	path_014,path_012,path_009,path_008,path_011
+mech_dept	mv_hostel	NONE	FOUND	870	6	NOT_STEP_FREE	path_014,path_012,path_009,path_008,path_011,path_021
+mech_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	1000	7	POSSIBLY_STEP_FREE	path_014,path_012,path_009,path_008,path_011,path_026,path_022
+mech_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mech_dept	chamundi_hostel	NONE	FOUND	920	6	POSSIBLY_STEP_FREE	path_014,path_012,path_009,path_008,path_011,path_026
+mech_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	920	6	POSSIBLY_STEP_FREE	path_014,path_012,path_009,path_008,path_011,path_026
+mech_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mech_dept	dj_hostel	NONE	FOUND	970	7	NOT_STEP_FREE	path_014,path_012,path_009,path_008,path_011,path_021,path_023
+mech_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	1050	7	POSSIBLY_STEP_FREE	path_014,path_012,path_009,path_008,path_011,path_033,path_024
+mech_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mech_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+mech_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+mech_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+dth	main_gate	NONE	FOUND	560	3	CONFIRMED_STEP_FREE	path_015,path_020,path_032
+dth	main_gate	AVOID_KNOWN_NO	FOUND	560	3	CONFIRMED_STEP_FREE	path_015,path_020,path_032
+dth	main_gate	CONFIRMED_ONLY	FOUND	560	3	CONFIRMED_STEP_FREE	path_015,path_020,path_032
+dth	back_gate	NONE	FOUND	950	6	POSSIBLY_STEP_FREE	path_015,path_012,path_009,path_008,path_011,path_033
+dth	back_gate	AVOID_KNOWN_NO	FOUND	950	6	POSSIBLY_STEP_FREE	path_015,path_012,path_009,path_008,path_011,path_033
+dth	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dth	civil_dept	NONE	FOUND	590	4	CONFIRMED_STEP_FREE	path_015,path_020,path_007,path_003
+dth	civil_dept	AVOID_KNOWN_NO	FOUND	590	4	CONFIRMED_STEP_FREE	path_015,path_020,path_007,path_003
+dth	civil_dept	CONFIRMED_ONLY	FOUND	590	4	CONFIRMED_STEP_FREE	path_015,path_020,path_007,path_003
+dth	cse_dept	NONE	FOUND	500	4	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_005
+dth	cse_dept	AVOID_KNOWN_NO	FOUND	500	4	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_005
+dth	cse_dept	CONFIRMED_ONLY	FOUND	500	4	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_005
+dth	health_centre	NONE	FOUND	600	5	POSSIBLY_STEP_FREE	path_015,path_012,path_009,path_005,path_004
+dth	health_centre	AVOID_KNOWN_NO	FOUND	600	5	POSSIBLY_STEP_FREE	path_015,path_012,path_009,path_005,path_004
+dth	health_centre	CONFIRMED_ONLY	FOUND	680	5	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008,path_028
+dth	eee_dept	NONE	FOUND	410	3	CONFIRMED_STEP_FREE	path_015,path_020,path_007
+dth	eee_dept	AVOID_KNOWN_NO	FOUND	410	3	CONFIRMED_STEP_FREE	path_015,path_020,path_007
+dth	eee_dept	CONFIRMED_ONLY	FOUND	410	3	CONFIRMED_STEP_FREE	path_015,path_020,path_007
+dth	ece_dept	NONE	FOUND	280	2	CONFIRMED_STEP_FREE	path_015,path_020
+dth	ece_dept	AVOID_KNOWN_NO	FOUND	280	2	CONFIRMED_STEP_FREE	path_015,path_020
+dth	ece_dept	CONFIRMED_ONLY	FOUND	280	2	CONFIRMED_STEP_FREE	path_015,path_020
+dth	krishna_hostel	NONE	FOUND	380	3	CONFIRMED_STEP_FREE	path_015,path_012,path_009
+dth	krishna_hostel	AVOID_KNOWN_NO	FOUND	380	3	CONFIRMED_STEP_FREE	path_015,path_012,path_009
+dth	krishna_hostel	CONFIRMED_ONLY	FOUND	380	3	CONFIRMED_STEP_FREE	path_015,path_012,path_009
+dth	iem_dept	NONE	FOUND	230	2	CONFIRMED_STEP_FREE	path_015,path_012
+dth	iem_dept	AVOID_KNOWN_NO	FOUND	230	2	CONFIRMED_STEP_FREE	path_015,path_012
+dth	iem_dept	CONFIRMED_ONLY	FOUND	230	2	CONFIRMED_STEP_FREE	path_015,path_012
+dth	quadrangle	NONE	FOUND	330	3	CONFIRMED_STEP_FREE	path_015,path_012,path_013
+dth	quadrangle	AVOID_KNOWN_NO	FOUND	330	3	CONFIRMED_STEP_FREE	path_015,path_012,path_013
+dth	quadrangle	CONFIRMED_ONLY	FOUND	330	3	CONFIRMED_STEP_FREE	path_015,path_012,path_013
+dth	admin_block	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_015
+dth	admin_block	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_015
+dth	admin_block	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_015
+dth	mech_dept	NONE	FOUND	180	2	CONFIRMED_STEP_FREE	path_015,path_014
+dth	mech_dept	AVOID_KNOWN_NO	FOUND	180	2	CONFIRMED_STEP_FREE	path_015,path_014
+dth	mech_dept	CONFIRMED_ONLY	FOUND	180	2	CONFIRMED_STEP_FREE	path_015,path_014
+dth	dth	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+dth	dth	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+dth	dth	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+dth	main_canteen	NONE	FOUND	450	4	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_016
+dth	main_canteen	AVOID_KNOWN_NO	FOUND	450	4	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_016
+dth	main_canteen	CONFIRMED_ONLY	FOUND	450	4	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_016
+dth	library	NONE	FOUND	440	4	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_034
+dth	library	AVOID_KNOWN_NO	FOUND	440	4	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_034
+dth	library	CONFIRMED_ONLY	FOUND	440	4	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_034
+dth	chemical_dept	NONE	FOUND	530	5	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_034,path_019
+dth	chemical_dept	AVOID_KNOWN_NO	FOUND	530	5	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_034,path_019
+dth	chemical_dept	CONFIRMED_ONLY	FOUND	530	5	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_034,path_019
+dth	et_dept	NONE	FOUND	550	5	POSSIBLY_STEP_FREE	path_015,path_012,path_013,path_016,path_018
+dth	et_dept	AVOID_KNOWN_NO	FOUND	550	5	POSSIBLY_STEP_FREE	path_015,path_012,path_013,path_016,path_018
+dth	et_dept	CONFIRMED_ONLY	FOUND	640	6	CONFIRMED_STEP_FREE	path_015,path_012,path_013,path_034,path_019,path_031
+dth	cauvery_hostel	NONE	FOUND	480	4	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008
+dth	cauvery_hostel	AVOID_KNOWN_NO	FOUND	480	4	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008
+dth	cauvery_hostel	CONFIRMED_ONLY	FOUND	480	4	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008
+dth	maths_dept	NONE	FOUND	560	5	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008,path_010
+dth	maths_dept	AVOID_KNOWN_NO	FOUND	560	5	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008,path_010
+dth	maths_dept	CONFIRMED_ONLY	FOUND	560	5	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008,path_010
+dth	aero_ise_dept	NONE	FOUND	600	5	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008,path_011
+dth	aero_ise_dept	AVOID_KNOWN_NO	FOUND	600	5	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008,path_011
+dth	aero_ise_dept	CONFIRMED_ONLY	FOUND	600	5	CONFIRMED_STEP_FREE	path_015,path_012,path_009,path_008,path_011
+dth	mv_hostel	NONE	FOUND	850	6	NOT_STEP_FREE	path_015,path_012,path_009,path_008,path_011,path_021
+dth	mv_hostel	AVOID_KNOWN_NO	FOUND	980	7	POSSIBLY_STEP_FREE	path_015,path_012,path_009,path_008,path_011,path_026,path_022
+dth	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dth	chamundi_hostel	NONE	FOUND	900	6	POSSIBLY_STEP_FREE	path_015,path_012,path_009,path_008,path_011,path_026
+dth	chamundi_hostel	AVOID_KNOWN_NO	FOUND	900	6	POSSIBLY_STEP_FREE	path_015,path_012,path_009,path_008,path_011,path_026
+dth	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dth	dj_hostel	NONE	FOUND	950	7	NOT_STEP_FREE	path_015,path_012,path_009,path_008,path_011,path_021,path_023
+dth	dj_hostel	AVOID_KNOWN_NO	FOUND	1030	7	POSSIBLY_STEP_FREE	path_015,path_012,path_009,path_008,path_011,path_033,path_024
+dth	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dth	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+dth	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+dth	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+main_canteen	main_gate	NONE	FOUND	670	5	CONFIRMED_STEP_FREE	path_016,path_013,path_027,path_003,path_001
+main_canteen	main_gate	AVOID_KNOWN_NO	FOUND	670	5	CONFIRMED_STEP_FREE	path_016,path_013,path_027,path_003,path_001
+main_canteen	main_gate	CONFIRMED_ONLY	FOUND	670	5	CONFIRMED_STEP_FREE	path_016,path_013,path_027,path_003,path_001
+main_canteen	back_gate	NONE	FOUND	650	3	POSSIBLY_STEP_FREE	path_018,path_030,path_033
+main_canteen	back_gate	AVOID_KNOWN_NO	FOUND	650	3	POSSIBLY_STEP_FREE	path_018,path_030,path_033
+main_canteen	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+main_canteen	civil_dept	NONE	FOUND	620	4	CONFIRMED_STEP_FREE	path_016,path_013,path_027,path_003
+main_canteen	civil_dept	AVOID_KNOWN_NO	FOUND	620	4	CONFIRMED_STEP_FREE	path_016,path_013,path_027,path_003
+main_canteen	civil_dept	CONFIRMED_ONLY	FOUND	620	4	CONFIRMED_STEP_FREE	path_016,path_013,path_027,path_003
+main_canteen	cse_dept	NONE	FOUND	490	4	CONFIRMED_STEP_FREE	path_016,path_013,path_009,path_005
+main_canteen	cse_dept	AVOID_KNOWN_NO	FOUND	490	4	CONFIRMED_STEP_FREE	path_016,path_013,path_009,path_005
+main_canteen	cse_dept	CONFIRMED_ONLY	FOUND	490	4	CONFIRMED_STEP_FREE	path_016,path_013,path_009,path_005
+main_canteen	health_centre	NONE	FOUND	590	5	POSSIBLY_STEP_FREE	path_016,path_013,path_009,path_005,path_004
+main_canteen	health_centre	AVOID_KNOWN_NO	FOUND	590	5	POSSIBLY_STEP_FREE	path_016,path_013,path_009,path_005,path_004
+main_canteen	health_centre	CONFIRMED_ONLY	FOUND	670	5	CONFIRMED_STEP_FREE	path_016,path_013,path_009,path_008,path_028
+main_canteen	eee_dept	NONE	FOUND	440	3	CONFIRMED_STEP_FREE	path_016,path_013,path_027
+main_canteen	eee_dept	AVOID_KNOWN_NO	FOUND	440	3	CONFIRMED_STEP_FREE	path_016,path_013,path_027
+main_canteen	eee_dept	CONFIRMED_ONLY	FOUND	440	3	CONFIRMED_STEP_FREE	path_016,path_013,path_027
+main_canteen	ece_dept	NONE	FOUND	570	4	CONFIRMED_STEP_FREE	path_016,path_013,path_012,path_020
+main_canteen	ece_dept	AVOID_KNOWN_NO	FOUND	570	4	CONFIRMED_STEP_FREE	path_016,path_013,path_012,path_020
+main_canteen	ece_dept	CONFIRMED_ONLY	FOUND	570	4	CONFIRMED_STEP_FREE	path_016,path_013,path_012,path_020
+main_canteen	krishna_hostel	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_016,path_013,path_009
+main_canteen	krishna_hostel	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_016,path_013,path_009
+main_canteen	krishna_hostel	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_016,path_013,path_009
+main_canteen	iem_dept	NONE	FOUND	220	2	CONFIRMED_STEP_FREE	path_016,path_013
+main_canteen	iem_dept	AVOID_KNOWN_NO	FOUND	220	2	CONFIRMED_STEP_FREE	path_016,path_013
+main_canteen	iem_dept	CONFIRMED_ONLY	FOUND	220	2	CONFIRMED_STEP_FREE	path_016,path_013
+main_canteen	quadrangle	NONE	FOUND	120	1	CONFIRMED_STEP_FREE	path_016
+main_canteen	quadrangle	AVOID_KNOWN_NO	FOUND	120	1	CONFIRMED_STEP_FREE	path_016
+main_canteen	quadrangle	CONFIRMED_ONLY	FOUND	120	1	CONFIRMED_STEP_FREE	path_016
+main_canteen	admin_block	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_016,path_013,path_012
+main_canteen	admin_block	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_016,path_013,path_012
+main_canteen	admin_block	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_016,path_013,path_012
+main_canteen	mech_dept	NONE	FOUND	470	4	CONFIRMED_STEP_FREE	path_016,path_013,path_012,path_014
+main_canteen	mech_dept	AVOID_KNOWN_NO	FOUND	470	4	CONFIRMED_STEP_FREE	path_016,path_013,path_012,path_014
+main_canteen	mech_dept	CONFIRMED_ONLY	FOUND	470	4	CONFIRMED_STEP_FREE	path_016,path_013,path_012,path_014
+main_canteen	dth	NONE	FOUND	450	4	CONFIRMED_STEP_FREE	path_016,path_013,path_012,path_015
+main_canteen	dth	AVOID_KNOWN_NO	FOUND	450	4	CONFIRMED_STEP_FREE	path_016,path_013,path_012,path_015
+main_canteen	dth	CONFIRMED_ONLY	FOUND	450	4	CONFIRMED_STEP_FREE	path_016,path_013,path_012,path_015
+main_canteen	main_canteen	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+main_canteen	main_canteen	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+main_canteen	main_canteen	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+main_canteen	library	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_017
+main_canteen	library	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_017
+main_canteen	library	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_017
+main_canteen	chemical_dept	NONE	FOUND	170	2	CONFIRMED_STEP_FREE	path_017,path_019
+main_canteen	chemical_dept	AVOID_KNOWN_NO	FOUND	170	2	CONFIRMED_STEP_FREE	path_017,path_019
+main_canteen	chemical_dept	CONFIRMED_ONLY	FOUND	170	2	CONFIRMED_STEP_FREE	path_017,path_019
+main_canteen	et_dept	NONE	FOUND	100	1	POSSIBLY_STEP_FREE	path_018
+main_canteen	et_dept	AVOID_KNOWN_NO	FOUND	100	1	POSSIBLY_STEP_FREE	path_018
+main_canteen	et_dept	CONFIRMED_ONLY	FOUND	280	3	CONFIRMED_STEP_FREE	path_017,path_019,path_031
+main_canteen	cauvery_hostel	NONE	FOUND	420	3	POSSIBLY_STEP_FREE	path_018,path_030,path_011
+main_canteen	cauvery_hostel	AVOID_KNOWN_NO	FOUND	420	3	POSSIBLY_STEP_FREE	path_018,path_030,path_011
+main_canteen	cauvery_hostel	CONFIRMED_ONLY	FOUND	470	4	CONFIRMED_STEP_FREE	path_016,path_013,path_009,path_008
+main_canteen	maths_dept	NONE	FOUND	500	4	POSSIBLY_STEP_FREE	path_018,path_030,path_011,path_010
+main_canteen	maths_dept	AVOID_KNOWN_NO	FOUND	500	4	POSSIBLY_STEP_FREE	path_018,path_030,path_011,path_010
+main_canteen	maths_dept	CONFIRMED_ONLY	FOUND	550	5	CONFIRMED_STEP_FREE	path_016,path_013,path_009,path_008,path_010
+main_canteen	aero_ise_dept	NONE	FOUND	300	2	POSSIBLY_STEP_FREE	path_018,path_030
+main_canteen	aero_ise_dept	AVOID_KNOWN_NO	FOUND	300	2	POSSIBLY_STEP_FREE	path_018,path_030
+main_canteen	aero_ise_dept	CONFIRMED_ONLY	FOUND	480	4	CONFIRMED_STEP_FREE	path_017,path_019,path_031,path_030
+main_canteen	mv_hostel	NONE	FOUND	550	3	NOT_STEP_FREE	path_018,path_030,path_021
+main_canteen	mv_hostel	AVOID_KNOWN_NO	FOUND	680	4	POSSIBLY_STEP_FREE	path_018,path_030,path_026,path_022
+main_canteen	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+main_canteen	chamundi_hostel	NONE	FOUND	600	3	POSSIBLY_STEP_FREE	path_018,path_030,path_026
+main_canteen	chamundi_hostel	AVOID_KNOWN_NO	FOUND	600	3	POSSIBLY_STEP_FREE	path_018,path_030,path_026
+main_canteen	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+main_canteen	dj_hostel	NONE	FOUND	650	4	NOT_STEP_FREE	path_018,path_030,path_021,path_023
+main_canteen	dj_hostel	AVOID_KNOWN_NO	FOUND	730	4	POSSIBLY_STEP_FREE	path_018,path_030,path_033,path_024
+main_canteen	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+main_canteen	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+main_canteen	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+main_canteen	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+library	main_gate	NONE	FOUND	660	5	CONFIRMED_STEP_FREE	path_034,path_013,path_027,path_003,path_001
+library	main_gate	AVOID_KNOWN_NO	FOUND	660	5	CONFIRMED_STEP_FREE	path_034,path_013,path_027,path_003,path_001
+library	main_gate	CONFIRMED_ONLY	FOUND	660	5	CONFIRMED_STEP_FREE	path_034,path_013,path_027,path_003,path_001
+library	back_gate	NONE	FOUND	730	4	POSSIBLY_STEP_FREE	path_017,path_018,path_030,path_033
+library	back_gate	AVOID_KNOWN_NO	FOUND	730	4	POSSIBLY_STEP_FREE	path_017,path_018,path_030,path_033
+library	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+library	civil_dept	NONE	FOUND	610	4	CONFIRMED_STEP_FREE	path_034,path_013,path_027,path_003
+library	civil_dept	AVOID_KNOWN_NO	FOUND	610	4	CONFIRMED_STEP_FREE	path_034,path_013,path_027,path_003
+library	civil_dept	CONFIRMED_ONLY	FOUND	610	4	CONFIRMED_STEP_FREE	path_034,path_013,path_027,path_003
+library	cse_dept	NONE	FOUND	480	4	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_005
+library	cse_dept	AVOID_KNOWN_NO	FOUND	480	4	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_005
+library	cse_dept	CONFIRMED_ONLY	FOUND	480	4	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_005
+library	health_centre	NONE	FOUND	580	5	POSSIBLY_STEP_FREE	path_034,path_013,path_009,path_005,path_004
+library	health_centre	AVOID_KNOWN_NO	FOUND	580	5	POSSIBLY_STEP_FREE	path_034,path_013,path_009,path_005,path_004
+library	health_centre	CONFIRMED_ONLY	FOUND	660	5	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_008,path_028
+library	eee_dept	NONE	FOUND	430	3	CONFIRMED_STEP_FREE	path_034,path_013,path_027
+library	eee_dept	AVOID_KNOWN_NO	FOUND	430	3	CONFIRMED_STEP_FREE	path_034,path_013,path_027
+library	eee_dept	CONFIRMED_ONLY	FOUND	430	3	CONFIRMED_STEP_FREE	path_034,path_013,path_027
+library	ece_dept	NONE	FOUND	560	4	CONFIRMED_STEP_FREE	path_034,path_013,path_012,path_020
+library	ece_dept	AVOID_KNOWN_NO	FOUND	560	4	CONFIRMED_STEP_FREE	path_034,path_013,path_012,path_020
+library	ece_dept	CONFIRMED_ONLY	FOUND	560	4	CONFIRMED_STEP_FREE	path_034,path_013,path_012,path_020
+library	krishna_hostel	NONE	FOUND	360	3	CONFIRMED_STEP_FREE	path_034,path_013,path_009
+library	krishna_hostel	AVOID_KNOWN_NO	FOUND	360	3	CONFIRMED_STEP_FREE	path_034,path_013,path_009
+library	krishna_hostel	CONFIRMED_ONLY	FOUND	360	3	CONFIRMED_STEP_FREE	path_034,path_013,path_009
+library	iem_dept	NONE	FOUND	210	2	CONFIRMED_STEP_FREE	path_034,path_013
+library	iem_dept	AVOID_KNOWN_NO	FOUND	210	2	CONFIRMED_STEP_FREE	path_034,path_013
+library	iem_dept	CONFIRMED_ONLY	FOUND	210	2	CONFIRMED_STEP_FREE	path_034,path_013
+library	quadrangle	NONE	FOUND	110	1	CONFIRMED_STEP_FREE	path_034
+library	quadrangle	AVOID_KNOWN_NO	FOUND	110	1	CONFIRMED_STEP_FREE	path_034
+library	quadrangle	CONFIRMED_ONLY	FOUND	110	1	CONFIRMED_STEP_FREE	path_034
+library	admin_block	NONE	FOUND	360	3	CONFIRMED_STEP_FREE	path_034,path_013,path_012
+library	admin_block	AVOID_KNOWN_NO	FOUND	360	3	CONFIRMED_STEP_FREE	path_034,path_013,path_012
+library	admin_block	CONFIRMED_ONLY	FOUND	360	3	CONFIRMED_STEP_FREE	path_034,path_013,path_012
+library	mech_dept	NONE	FOUND	460	4	CONFIRMED_STEP_FREE	path_034,path_013,path_012,path_014
+library	mech_dept	AVOID_KNOWN_NO	FOUND	460	4	CONFIRMED_STEP_FREE	path_034,path_013,path_012,path_014
+library	mech_dept	CONFIRMED_ONLY	FOUND	460	4	CONFIRMED_STEP_FREE	path_034,path_013,path_012,path_014
+library	dth	NONE	FOUND	440	4	CONFIRMED_STEP_FREE	path_034,path_013,path_012,path_015
+library	dth	AVOID_KNOWN_NO	FOUND	440	4	CONFIRMED_STEP_FREE	path_034,path_013,path_012,path_015
+library	dth	CONFIRMED_ONLY	FOUND	440	4	CONFIRMED_STEP_FREE	path_034,path_013,path_012,path_015
+library	main_canteen	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_017
+library	main_canteen	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_017
+library	main_canteen	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_017
+library	library	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+library	library	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+library	library	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+library	chemical_dept	NONE	FOUND	90	1	CONFIRMED_STEP_FREE	path_019
+library	chemical_dept	AVOID_KNOWN_NO	FOUND	90	1	CONFIRMED_STEP_FREE	path_019
+library	chemical_dept	CONFIRMED_ONLY	FOUND	90	1	CONFIRMED_STEP_FREE	path_019
+library	et_dept	NONE	FOUND	180	2	POSSIBLY_STEP_FREE	path_017,path_018
+library	et_dept	AVOID_KNOWN_NO	FOUND	180	2	POSSIBLY_STEP_FREE	path_017,path_018
+library	et_dept	CONFIRMED_ONLY	FOUND	200	2	CONFIRMED_STEP_FREE	path_019,path_031
+library	cauvery_hostel	NONE	FOUND	460	4	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_008
+library	cauvery_hostel	AVOID_KNOWN_NO	FOUND	460	4	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_008
+library	cauvery_hostel	CONFIRMED_ONLY	FOUND	460	4	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_008
+library	maths_dept	NONE	FOUND	540	5	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_008,path_010
+library	maths_dept	AVOID_KNOWN_NO	FOUND	540	5	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_008,path_010
+library	maths_dept	CONFIRMED_ONLY	FOUND	540	5	CONFIRMED_STEP_FREE	path_034,path_013,path_009,path_008,path_010
+library	aero_ise_dept	NONE	FOUND	380	3	POSSIBLY_STEP_FREE	path_017,path_018,path_030
+library	aero_ise_dept	AVOID_KNOWN_NO	FOUND	380	3	POSSIBLY_STEP_FREE	path_017,path_018,path_030
+library	aero_ise_dept	CONFIRMED_ONLY	FOUND	400	3	CONFIRMED_STEP_FREE	path_019,path_031,path_030
+library	mv_hostel	NONE	FOUND	630	4	NOT_STEP_FREE	path_017,path_018,path_030,path_021
+library	mv_hostel	AVOID_KNOWN_NO	FOUND	760	5	POSSIBLY_STEP_FREE	path_017,path_018,path_030,path_026,path_022
+library	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+library	chamundi_hostel	NONE	FOUND	680	4	POSSIBLY_STEP_FREE	path_017,path_018,path_030,path_026
+library	chamundi_hostel	AVOID_KNOWN_NO	FOUND	680	4	POSSIBLY_STEP_FREE	path_017,path_018,path_030,path_026
+library	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+library	dj_hostel	NONE	FOUND	730	5	NOT_STEP_FREE	path_017,path_018,path_030,path_021,path_023
+library	dj_hostel	AVOID_KNOWN_NO	FOUND	810	5	POSSIBLY_STEP_FREE	path_017,path_018,path_030,path_033,path_024
+library	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+library	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+library	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+library	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+chemical_dept	main_gate	NONE	FOUND	750	6	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_027,path_003,path_001
+chemical_dept	main_gate	AVOID_KNOWN_NO	FOUND	750	6	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_027,path_003,path_001
+chemical_dept	main_gate	CONFIRMED_ONLY	FOUND	750	6	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_027,path_003,path_001
+chemical_dept	back_gate	NONE	FOUND	660	3	POSSIBLY_STEP_FREE	path_031,path_030,path_033
+chemical_dept	back_gate	AVOID_KNOWN_NO	FOUND	660	3	POSSIBLY_STEP_FREE	path_031,path_030,path_033
+chemical_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chemical_dept	civil_dept	NONE	FOUND	700	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_027,path_003
+chemical_dept	civil_dept	AVOID_KNOWN_NO	FOUND	700	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_027,path_003
+chemical_dept	civil_dept	CONFIRMED_ONLY	FOUND	700	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_027,path_003
+chemical_dept	cse_dept	NONE	FOUND	570	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_009,path_005
+chemical_dept	cse_dept	AVOID_KNOWN_NO	FOUND	570	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_009,path_005
+chemical_dept	cse_dept	CONFIRMED_ONLY	FOUND	570	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_009,path_005
+chemical_dept	health_centre	NONE	FOUND	630	4	CONFIRMED_STEP_FREE	path_031,path_030,path_011,path_028
+chemical_dept	health_centre	AVOID_KNOWN_NO	FOUND	630	4	CONFIRMED_STEP_FREE	path_031,path_030,path_011,path_028
+chemical_dept	health_centre	CONFIRMED_ONLY	FOUND	630	4	CONFIRMED_STEP_FREE	path_031,path_030,path_011,path_028
+chemical_dept	eee_dept	NONE	FOUND	520	4	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_027
+chemical_dept	eee_dept	AVOID_KNOWN_NO	FOUND	520	4	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_027
+chemical_dept	eee_dept	CONFIRMED_ONLY	FOUND	520	4	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_027
+chemical_dept	ece_dept	NONE	FOUND	650	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012,path_020
+chemical_dept	ece_dept	AVOID_KNOWN_NO	FOUND	650	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012,path_020
+chemical_dept	ece_dept	CONFIRMED_ONLY	FOUND	650	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012,path_020
+chemical_dept	krishna_hostel	NONE	FOUND	450	4	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_009
+chemical_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	450	4	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_009
+chemical_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	450	4	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_009
+chemical_dept	iem_dept	NONE	FOUND	300	3	CONFIRMED_STEP_FREE	path_019,path_034,path_013
+chemical_dept	iem_dept	AVOID_KNOWN_NO	FOUND	300	3	CONFIRMED_STEP_FREE	path_019,path_034,path_013
+chemical_dept	iem_dept	CONFIRMED_ONLY	FOUND	300	3	CONFIRMED_STEP_FREE	path_019,path_034,path_013
+chemical_dept	quadrangle	NONE	FOUND	200	2	CONFIRMED_STEP_FREE	path_019,path_034
+chemical_dept	quadrangle	AVOID_KNOWN_NO	FOUND	200	2	CONFIRMED_STEP_FREE	path_019,path_034
+chemical_dept	quadrangle	CONFIRMED_ONLY	FOUND	200	2	CONFIRMED_STEP_FREE	path_019,path_034
+chemical_dept	admin_block	NONE	FOUND	450	4	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012
+chemical_dept	admin_block	AVOID_KNOWN_NO	FOUND	450	4	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012
+chemical_dept	admin_block	CONFIRMED_ONLY	FOUND	450	4	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012
+chemical_dept	mech_dept	NONE	FOUND	550	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012,path_014
+chemical_dept	mech_dept	AVOID_KNOWN_NO	FOUND	550	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012,path_014
+chemical_dept	mech_dept	CONFIRMED_ONLY	FOUND	550	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012,path_014
+chemical_dept	dth	NONE	FOUND	530	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012,path_015
+chemical_dept	dth	AVOID_KNOWN_NO	FOUND	530	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012,path_015
+chemical_dept	dth	CONFIRMED_ONLY	FOUND	530	5	CONFIRMED_STEP_FREE	path_019,path_034,path_013,path_012,path_015
+chemical_dept	main_canteen	NONE	FOUND	170	2	CONFIRMED_STEP_FREE	path_019,path_017
+chemical_dept	main_canteen	AVOID_KNOWN_NO	FOUND	170	2	CONFIRMED_STEP_FREE	path_019,path_017
+chemical_dept	main_canteen	CONFIRMED_ONLY	FOUND	170	2	CONFIRMED_STEP_FREE	path_019,path_017
+chemical_dept	library	NONE	FOUND	90	1	CONFIRMED_STEP_FREE	path_019
+chemical_dept	library	AVOID_KNOWN_NO	FOUND	90	1	CONFIRMED_STEP_FREE	path_019
+chemical_dept	library	CONFIRMED_ONLY	FOUND	90	1	CONFIRMED_STEP_FREE	path_019
+chemical_dept	chemical_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+chemical_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+chemical_dept	chemical_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+chemical_dept	et_dept	NONE	FOUND	110	1	CONFIRMED_STEP_FREE	path_031
+chemical_dept	et_dept	AVOID_KNOWN_NO	FOUND	110	1	CONFIRMED_STEP_FREE	path_031
+chemical_dept	et_dept	CONFIRMED_ONLY	FOUND	110	1	CONFIRMED_STEP_FREE	path_031
+chemical_dept	cauvery_hostel	NONE	FOUND	430	3	CONFIRMED_STEP_FREE	path_031,path_030,path_011
+chemical_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	430	3	CONFIRMED_STEP_FREE	path_031,path_030,path_011
+chemical_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	430	3	CONFIRMED_STEP_FREE	path_031,path_030,path_011
+chemical_dept	maths_dept	NONE	FOUND	510	4	CONFIRMED_STEP_FREE	path_031,path_030,path_011,path_010
+chemical_dept	maths_dept	AVOID_KNOWN_NO	FOUND	510	4	CONFIRMED_STEP_FREE	path_031,path_030,path_011,path_010
+chemical_dept	maths_dept	CONFIRMED_ONLY	FOUND	510	4	CONFIRMED_STEP_FREE	path_031,path_030,path_011,path_010
+chemical_dept	aero_ise_dept	NONE	FOUND	310	2	CONFIRMED_STEP_FREE	path_031,path_030
+chemical_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	310	2	CONFIRMED_STEP_FREE	path_031,path_030
+chemical_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	310	2	CONFIRMED_STEP_FREE	path_031,path_030
+chemical_dept	mv_hostel	NONE	FOUND	560	3	NOT_STEP_FREE	path_031,path_030,path_021
+chemical_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	690	4	POSSIBLY_STEP_FREE	path_031,path_030,path_026,path_022
+chemical_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chemical_dept	chamundi_hostel	NONE	FOUND	610	3	POSSIBLY_STEP_FREE	path_031,path_030,path_026
+chemical_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	610	3	POSSIBLY_STEP_FREE	path_031,path_030,path_026
+chemical_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chemical_dept	dj_hostel	NONE	FOUND	660	4	NOT_STEP_FREE	path_031,path_030,path_021,path_023
+chemical_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	740	4	POSSIBLY_STEP_FREE	path_031,path_030,path_033,path_024
+chemical_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chemical_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+chemical_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+chemical_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+et_dept	main_gate	NONE	FOUND	770	6	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_027,path_003,path_001
+et_dept	main_gate	AVOID_KNOWN_NO	FOUND	770	6	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_027,path_003,path_001
+et_dept	main_gate	CONFIRMED_ONLY	FOUND	790	6	CONFIRMED_STEP_FREE	path_030,path_011,path_008,path_005,path_002,path_001
+et_dept	back_gate	NONE	FOUND	550	2	POSSIBLY_STEP_FREE	path_030,path_033
+et_dept	back_gate	AVOID_KNOWN_NO	FOUND	550	2	POSSIBLY_STEP_FREE	path_030,path_033
+et_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+et_dept	civil_dept	NONE	FOUND	720	5	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_027,path_003
+et_dept	civil_dept	AVOID_KNOWN_NO	FOUND	720	5	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_027,path_003
+et_dept	civil_dept	CONFIRMED_ONLY	FOUND	740	5	CONFIRMED_STEP_FREE	path_030,path_011,path_008,path_005,path_002
+et_dept	cse_dept	NONE	FOUND	540	4	CONFIRMED_STEP_FREE	path_030,path_011,path_008,path_005
+et_dept	cse_dept	AVOID_KNOWN_NO	FOUND	540	4	CONFIRMED_STEP_FREE	path_030,path_011,path_008,path_005
+et_dept	cse_dept	CONFIRMED_ONLY	FOUND	540	4	CONFIRMED_STEP_FREE	path_030,path_011,path_008,path_005
+et_dept	health_centre	NONE	FOUND	520	3	CONFIRMED_STEP_FREE	path_030,path_011,path_028
+et_dept	health_centre	AVOID_KNOWN_NO	FOUND	520	3	CONFIRMED_STEP_FREE	path_030,path_011,path_028
+et_dept	health_centre	CONFIRMED_ONLY	FOUND	520	3	CONFIRMED_STEP_FREE	path_030,path_011,path_028
+et_dept	eee_dept	NONE	FOUND	540	4	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_027
+et_dept	eee_dept	AVOID_KNOWN_NO	FOUND	540	4	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_027
+et_dept	eee_dept	CONFIRMED_ONLY	FOUND	630	5	CONFIRMED_STEP_FREE	path_031,path_019,path_034,path_013,path_027
+et_dept	ece_dept	NONE	FOUND	670	5	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_012,path_020
+et_dept	ece_dept	AVOID_KNOWN_NO	FOUND	670	5	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_012,path_020
+et_dept	ece_dept	CONFIRMED_ONLY	FOUND	760	6	CONFIRMED_STEP_FREE	path_031,path_019,path_034,path_013,path_012,path_020
+et_dept	krishna_hostel	NONE	FOUND	420	3	CONFIRMED_STEP_FREE	path_030,path_011,path_008
+et_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	420	3	CONFIRMED_STEP_FREE	path_030,path_011,path_008
+et_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	420	3	CONFIRMED_STEP_FREE	path_030,path_011,path_008
+et_dept	iem_dept	NONE	FOUND	320	3	POSSIBLY_STEP_FREE	path_018,path_016,path_013
+et_dept	iem_dept	AVOID_KNOWN_NO	FOUND	320	3	POSSIBLY_STEP_FREE	path_018,path_016,path_013
+et_dept	iem_dept	CONFIRMED_ONLY	FOUND	410	4	CONFIRMED_STEP_FREE	path_031,path_019,path_034,path_013
+et_dept	quadrangle	NONE	FOUND	220	2	POSSIBLY_STEP_FREE	path_018,path_016
+et_dept	quadrangle	AVOID_KNOWN_NO	FOUND	220	2	POSSIBLY_STEP_FREE	path_018,path_016
+et_dept	quadrangle	CONFIRMED_ONLY	FOUND	310	3	CONFIRMED_STEP_FREE	path_031,path_019,path_034
+et_dept	admin_block	NONE	FOUND	470	4	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_012
+et_dept	admin_block	AVOID_KNOWN_NO	FOUND	470	4	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_012
+et_dept	admin_block	CONFIRMED_ONLY	FOUND	560	5	CONFIRMED_STEP_FREE	path_031,path_019,path_034,path_013,path_012
+et_dept	mech_dept	NONE	FOUND	570	5	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_012,path_014
+et_dept	mech_dept	AVOID_KNOWN_NO	FOUND	570	5	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_012,path_014
+et_dept	mech_dept	CONFIRMED_ONLY	FOUND	660	6	CONFIRMED_STEP_FREE	path_031,path_019,path_034,path_013,path_012,path_014
+et_dept	dth	NONE	FOUND	550	5	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_012,path_015
+et_dept	dth	AVOID_KNOWN_NO	FOUND	550	5	POSSIBLY_STEP_FREE	path_018,path_016,path_013,path_012,path_015
+et_dept	dth	CONFIRMED_ONLY	FOUND	640	6	CONFIRMED_STEP_FREE	path_031,path_019,path_034,path_013,path_012,path_015
+et_dept	main_canteen	NONE	FOUND	100	1	POSSIBLY_STEP_FREE	path_018
+et_dept	main_canteen	AVOID_KNOWN_NO	FOUND	100	1	POSSIBLY_STEP_FREE	path_018
+et_dept	main_canteen	CONFIRMED_ONLY	FOUND	280	3	CONFIRMED_STEP_FREE	path_031,path_019,path_017
+et_dept	library	NONE	FOUND	180	2	POSSIBLY_STEP_FREE	path_018,path_017
+et_dept	library	AVOID_KNOWN_NO	FOUND	180	2	POSSIBLY_STEP_FREE	path_018,path_017
+et_dept	library	CONFIRMED_ONLY	FOUND	200	2	CONFIRMED_STEP_FREE	path_031,path_019
+et_dept	chemical_dept	NONE	FOUND	110	1	CONFIRMED_STEP_FREE	path_031
+et_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	110	1	CONFIRMED_STEP_FREE	path_031
+et_dept	chemical_dept	CONFIRMED_ONLY	FOUND	110	1	CONFIRMED_STEP_FREE	path_031
+et_dept	et_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+et_dept	et_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+et_dept	et_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+et_dept	cauvery_hostel	NONE	FOUND	320	2	CONFIRMED_STEP_FREE	path_030,path_011
+et_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	320	2	CONFIRMED_STEP_FREE	path_030,path_011
+et_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	320	2	CONFIRMED_STEP_FREE	path_030,path_011
+et_dept	maths_dept	NONE	FOUND	400	3	CONFIRMED_STEP_FREE	path_030,path_011,path_010
+et_dept	maths_dept	AVOID_KNOWN_NO	FOUND	400	3	CONFIRMED_STEP_FREE	path_030,path_011,path_010
+et_dept	maths_dept	CONFIRMED_ONLY	FOUND	400	3	CONFIRMED_STEP_FREE	path_030,path_011,path_010
+et_dept	aero_ise_dept	NONE	FOUND	200	1	CONFIRMED_STEP_FREE	path_030
+et_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	200	1	CONFIRMED_STEP_FREE	path_030
+et_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	200	1	CONFIRMED_STEP_FREE	path_030
+et_dept	mv_hostel	NONE	FOUND	450	2	NOT_STEP_FREE	path_030,path_021
+et_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	580	3	POSSIBLY_STEP_FREE	path_030,path_026,path_022
+et_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+et_dept	chamundi_hostel	NONE	FOUND	500	2	POSSIBLY_STEP_FREE	path_030,path_026
+et_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	500	2	POSSIBLY_STEP_FREE	path_030,path_026
+et_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+et_dept	dj_hostel	NONE	FOUND	550	3	NOT_STEP_FREE	path_030,path_021,path_023
+et_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	630	3	POSSIBLY_STEP_FREE	path_030,path_033,path_024
+et_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+et_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+et_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+et_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+cauvery_hostel	main_gate	NONE	FOUND	470	4	CONFIRMED_STEP_FREE	path_008,path_005,path_002,path_001
+cauvery_hostel	main_gate	AVOID_KNOWN_NO	FOUND	470	4	CONFIRMED_STEP_FREE	path_008,path_005,path_002,path_001
+cauvery_hostel	main_gate	CONFIRMED_ONLY	FOUND	470	4	CONFIRMED_STEP_FREE	path_008,path_005,path_002,path_001
+cauvery_hostel	back_gate	NONE	FOUND	470	2	POSSIBLY_STEP_FREE	path_011,path_033
+cauvery_hostel	back_gate	AVOID_KNOWN_NO	FOUND	470	2	POSSIBLY_STEP_FREE	path_011,path_033
+cauvery_hostel	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+cauvery_hostel	civil_dept	NONE	FOUND	420	3	CONFIRMED_STEP_FREE	path_008,path_005,path_002
+cauvery_hostel	civil_dept	AVOID_KNOWN_NO	FOUND	420	3	CONFIRMED_STEP_FREE	path_008,path_005,path_002
+cauvery_hostel	civil_dept	CONFIRMED_ONLY	FOUND	420	3	CONFIRMED_STEP_FREE	path_008,path_005,path_002
+cauvery_hostel	cse_dept	NONE	FOUND	220	2	CONFIRMED_STEP_FREE	path_008,path_005
+cauvery_hostel	cse_dept	AVOID_KNOWN_NO	FOUND	220	2	CONFIRMED_STEP_FREE	path_008,path_005
+cauvery_hostel	cse_dept	CONFIRMED_ONLY	FOUND	220	2	CONFIRMED_STEP_FREE	path_008,path_005
+cauvery_hostel	health_centre	NONE	FOUND	200	1	CONFIRMED_STEP_FREE	path_028
+cauvery_hostel	health_centre	AVOID_KNOWN_NO	FOUND	200	1	CONFIRMED_STEP_FREE	path_028
+cauvery_hostel	health_centre	CONFIRMED_ONLY	FOUND	200	1	CONFIRMED_STEP_FREE	path_028
+cauvery_hostel	eee_dept	NONE	FOUND	370	3	NOT_STEP_FREE	path_008,path_005,path_006
+cauvery_hostel	eee_dept	AVOID_KNOWN_NO	FOUND	470	3	CONFIRMED_STEP_FREE	path_008,path_009,path_027
+cauvery_hostel	eee_dept	CONFIRMED_ONLY	FOUND	470	3	CONFIRMED_STEP_FREE	path_008,path_009,path_027
+cauvery_hostel	ece_dept	NONE	FOUND	500	4	NOT_STEP_FREE	path_008,path_005,path_006,path_007
+cauvery_hostel	ece_dept	AVOID_KNOWN_NO	FOUND	600	4	CONFIRMED_STEP_FREE	path_008,path_009,path_012,path_020
+cauvery_hostel	ece_dept	CONFIRMED_ONLY	FOUND	600	4	CONFIRMED_STEP_FREE	path_008,path_009,path_012,path_020
+cauvery_hostel	krishna_hostel	NONE	FOUND	100	1	CONFIRMED_STEP_FREE	path_008
+cauvery_hostel	krishna_hostel	AVOID_KNOWN_NO	FOUND	100	1	CONFIRMED_STEP_FREE	path_008
+cauvery_hostel	krishna_hostel	CONFIRMED_ONLY	FOUND	100	1	CONFIRMED_STEP_FREE	path_008
+cauvery_hostel	iem_dept	NONE	FOUND	250	2	CONFIRMED_STEP_FREE	path_008,path_009
+cauvery_hostel	iem_dept	AVOID_KNOWN_NO	FOUND	250	2	CONFIRMED_STEP_FREE	path_008,path_009
+cauvery_hostel	iem_dept	CONFIRMED_ONLY	FOUND	250	2	CONFIRMED_STEP_FREE	path_008,path_009
+cauvery_hostel	quadrangle	NONE	FOUND	350	3	CONFIRMED_STEP_FREE	path_008,path_009,path_013
+cauvery_hostel	quadrangle	AVOID_KNOWN_NO	FOUND	350	3	CONFIRMED_STEP_FREE	path_008,path_009,path_013
+cauvery_hostel	quadrangle	CONFIRMED_ONLY	FOUND	350	3	CONFIRMED_STEP_FREE	path_008,path_009,path_013
+cauvery_hostel	admin_block	NONE	FOUND	400	3	CONFIRMED_STEP_FREE	path_008,path_009,path_012
+cauvery_hostel	admin_block	AVOID_KNOWN_NO	FOUND	400	3	CONFIRMED_STEP_FREE	path_008,path_009,path_012
+cauvery_hostel	admin_block	CONFIRMED_ONLY	FOUND	400	3	CONFIRMED_STEP_FREE	path_008,path_009,path_012
+cauvery_hostel	mech_dept	NONE	FOUND	500	4	CONFIRMED_STEP_FREE	path_008,path_009,path_012,path_014
+cauvery_hostel	mech_dept	AVOID_KNOWN_NO	FOUND	500	4	CONFIRMED_STEP_FREE	path_008,path_009,path_012,path_014
+cauvery_hostel	mech_dept	CONFIRMED_ONLY	FOUND	500	4	CONFIRMED_STEP_FREE	path_008,path_009,path_012,path_014
+cauvery_hostel	dth	NONE	FOUND	480	4	CONFIRMED_STEP_FREE	path_008,path_009,path_012,path_015
+cauvery_hostel	dth	AVOID_KNOWN_NO	FOUND	480	4	CONFIRMED_STEP_FREE	path_008,path_009,path_012,path_015
+cauvery_hostel	dth	CONFIRMED_ONLY	FOUND	480	4	CONFIRMED_STEP_FREE	path_008,path_009,path_012,path_015
+cauvery_hostel	main_canteen	NONE	FOUND	420	3	POSSIBLY_STEP_FREE	path_011,path_030,path_018
+cauvery_hostel	main_canteen	AVOID_KNOWN_NO	FOUND	420	3	POSSIBLY_STEP_FREE	path_011,path_030,path_018
+cauvery_hostel	main_canteen	CONFIRMED_ONLY	FOUND	470	4	CONFIRMED_STEP_FREE	path_008,path_009,path_013,path_016
+cauvery_hostel	library	NONE	FOUND	460	4	CONFIRMED_STEP_FREE	path_008,path_009,path_013,path_034
+cauvery_hostel	library	AVOID_KNOWN_NO	FOUND	460	4	CONFIRMED_STEP_FREE	path_008,path_009,path_013,path_034
+cauvery_hostel	library	CONFIRMED_ONLY	FOUND	460	4	CONFIRMED_STEP_FREE	path_008,path_009,path_013,path_034
+cauvery_hostel	chemical_dept	NONE	FOUND	430	3	CONFIRMED_STEP_FREE	path_011,path_030,path_031
+cauvery_hostel	chemical_dept	AVOID_KNOWN_NO	FOUND	430	3	CONFIRMED_STEP_FREE	path_011,path_030,path_031
+cauvery_hostel	chemical_dept	CONFIRMED_ONLY	FOUND	430	3	CONFIRMED_STEP_FREE	path_011,path_030,path_031
+cauvery_hostel	et_dept	NONE	FOUND	320	2	CONFIRMED_STEP_FREE	path_011,path_030
+cauvery_hostel	et_dept	AVOID_KNOWN_NO	FOUND	320	2	CONFIRMED_STEP_FREE	path_011,path_030
+cauvery_hostel	et_dept	CONFIRMED_ONLY	FOUND	320	2	CONFIRMED_STEP_FREE	path_011,path_030
+cauvery_hostel	cauvery_hostel	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+cauvery_hostel	cauvery_hostel	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+cauvery_hostel	cauvery_hostel	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+cauvery_hostel	maths_dept	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_010
+cauvery_hostel	maths_dept	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_010
+cauvery_hostel	maths_dept	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_010
+cauvery_hostel	aero_ise_dept	NONE	FOUND	120	1	CONFIRMED_STEP_FREE	path_011
+cauvery_hostel	aero_ise_dept	AVOID_KNOWN_NO	FOUND	120	1	CONFIRMED_STEP_FREE	path_011
+cauvery_hostel	aero_ise_dept	CONFIRMED_ONLY	FOUND	120	1	CONFIRMED_STEP_FREE	path_011
+cauvery_hostel	mv_hostel	NONE	FOUND	370	2	NOT_STEP_FREE	path_011,path_021
+cauvery_hostel	mv_hostel	AVOID_KNOWN_NO	FOUND	500	3	POSSIBLY_STEP_FREE	path_011,path_026,path_022
+cauvery_hostel	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+cauvery_hostel	chamundi_hostel	NONE	FOUND	420	2	POSSIBLY_STEP_FREE	path_011,path_026
+cauvery_hostel	chamundi_hostel	AVOID_KNOWN_NO	FOUND	420	2	POSSIBLY_STEP_FREE	path_011,path_026
+cauvery_hostel	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+cauvery_hostel	dj_hostel	NONE	FOUND	470	3	NOT_STEP_FREE	path_011,path_021,path_023
+cauvery_hostel	dj_hostel	AVOID_KNOWN_NO	FOUND	550	3	POSSIBLY_STEP_FREE	path_011,path_033,path_024
+cauvery_hostel	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+cauvery_hostel	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+cauvery_hostel	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+cauvery_hostel	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+maths_dept	main_gate	NONE	FOUND	550	5	CONFIRMED_STEP_FREE	path_010,path_008,path_005,path_002,path_001
+maths_dept	main_gate	AVOID_KNOWN_NO	FOUND	550	5	CONFIRMED_STEP_FREE	path_010,path_008,path_005,path_002,path_001
+maths_dept	main_gate	CONFIRMED_ONLY	FOUND	550	5	CONFIRMED_STEP_FREE	path_010,path_008,path_005,path_002,path_001
+maths_dept	back_gate	NONE	FOUND	550	3	POSSIBLY_STEP_FREE	path_010,path_011,path_033
+maths_dept	back_gate	AVOID_KNOWN_NO	FOUND	550	3	POSSIBLY_STEP_FREE	path_010,path_011,path_033
+maths_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+maths_dept	civil_dept	NONE	FOUND	500	4	CONFIRMED_STEP_FREE	path_010,path_008,path_005,path_002
+maths_dept	civil_dept	AVOID_KNOWN_NO	FOUND	500	4	CONFIRMED_STEP_FREE	path_010,path_008,path_005,path_002
+maths_dept	civil_dept	CONFIRMED_ONLY	FOUND	500	4	CONFIRMED_STEP_FREE	path_010,path_008,path_005,path_002
+maths_dept	cse_dept	NONE	FOUND	300	3	CONFIRMED_STEP_FREE	path_010,path_008,path_005
+maths_dept	cse_dept	AVOID_KNOWN_NO	FOUND	300	3	CONFIRMED_STEP_FREE	path_010,path_008,path_005
+maths_dept	cse_dept	CONFIRMED_ONLY	FOUND	300	3	CONFIRMED_STEP_FREE	path_010,path_008,path_005
+maths_dept	health_centre	NONE	FOUND	280	2	CONFIRMED_STEP_FREE	path_010,path_028
+maths_dept	health_centre	AVOID_KNOWN_NO	FOUND	280	2	CONFIRMED_STEP_FREE	path_010,path_028
+maths_dept	health_centre	CONFIRMED_ONLY	FOUND	280	2	CONFIRMED_STEP_FREE	path_010,path_028
+maths_dept	eee_dept	NONE	FOUND	450	4	NOT_STEP_FREE	path_010,path_008,path_005,path_006
+maths_dept	eee_dept	AVOID_KNOWN_NO	FOUND	550	4	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_027
+maths_dept	eee_dept	CONFIRMED_ONLY	FOUND	550	4	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_027
+maths_dept	ece_dept	NONE	FOUND	580	5	NOT_STEP_FREE	path_010,path_008,path_005,path_006,path_007
+maths_dept	ece_dept	AVOID_KNOWN_NO	FOUND	680	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012,path_020
+maths_dept	ece_dept	CONFIRMED_ONLY	FOUND	680	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012,path_020
+maths_dept	krishna_hostel	NONE	FOUND	180	2	CONFIRMED_STEP_FREE	path_010,path_008
+maths_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	180	2	CONFIRMED_STEP_FREE	path_010,path_008
+maths_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	180	2	CONFIRMED_STEP_FREE	path_010,path_008
+maths_dept	iem_dept	NONE	FOUND	330	3	CONFIRMED_STEP_FREE	path_010,path_008,path_009
+maths_dept	iem_dept	AVOID_KNOWN_NO	FOUND	330	3	CONFIRMED_STEP_FREE	path_010,path_008,path_009
+maths_dept	iem_dept	CONFIRMED_ONLY	FOUND	330	3	CONFIRMED_STEP_FREE	path_010,path_008,path_009
+maths_dept	quadrangle	NONE	FOUND	430	4	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_013
+maths_dept	quadrangle	AVOID_KNOWN_NO	FOUND	430	4	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_013
+maths_dept	quadrangle	CONFIRMED_ONLY	FOUND	430	4	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_013
+maths_dept	admin_block	NONE	FOUND	480	4	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012
+maths_dept	admin_block	AVOID_KNOWN_NO	FOUND	480	4	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012
+maths_dept	admin_block	CONFIRMED_ONLY	FOUND	480	4	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012
+maths_dept	mech_dept	NONE	FOUND	580	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012,path_014
+maths_dept	mech_dept	AVOID_KNOWN_NO	FOUND	580	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012,path_014
+maths_dept	mech_dept	CONFIRMED_ONLY	FOUND	580	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012,path_014
+maths_dept	dth	NONE	FOUND	560	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012,path_015
+maths_dept	dth	AVOID_KNOWN_NO	FOUND	560	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012,path_015
+maths_dept	dth	CONFIRMED_ONLY	FOUND	560	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_012,path_015
+maths_dept	main_canteen	NONE	FOUND	500	4	POSSIBLY_STEP_FREE	path_010,path_011,path_030,path_018
+maths_dept	main_canteen	AVOID_KNOWN_NO	FOUND	500	4	POSSIBLY_STEP_FREE	path_010,path_011,path_030,path_018
+maths_dept	main_canteen	CONFIRMED_ONLY	FOUND	550	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_013,path_016
+maths_dept	library	NONE	FOUND	540	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_013,path_034
+maths_dept	library	AVOID_KNOWN_NO	FOUND	540	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_013,path_034
+maths_dept	library	CONFIRMED_ONLY	FOUND	540	5	CONFIRMED_STEP_FREE	path_010,path_008,path_009,path_013,path_034
+maths_dept	chemical_dept	NONE	FOUND	510	4	CONFIRMED_STEP_FREE	path_010,path_011,path_030,path_031
+maths_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	510	4	CONFIRMED_STEP_FREE	path_010,path_011,path_030,path_031
+maths_dept	chemical_dept	CONFIRMED_ONLY	FOUND	510	4	CONFIRMED_STEP_FREE	path_010,path_011,path_030,path_031
+maths_dept	et_dept	NONE	FOUND	400	3	CONFIRMED_STEP_FREE	path_010,path_011,path_030
+maths_dept	et_dept	AVOID_KNOWN_NO	FOUND	400	3	CONFIRMED_STEP_FREE	path_010,path_011,path_030
+maths_dept	et_dept	CONFIRMED_ONLY	FOUND	400	3	CONFIRMED_STEP_FREE	path_010,path_011,path_030
+maths_dept	cauvery_hostel	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_010
+maths_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_010
+maths_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_010
+maths_dept	maths_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+maths_dept	maths_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+maths_dept	maths_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+maths_dept	aero_ise_dept	NONE	FOUND	200	2	CONFIRMED_STEP_FREE	path_010,path_011
+maths_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	200	2	CONFIRMED_STEP_FREE	path_010,path_011
+maths_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	200	2	CONFIRMED_STEP_FREE	path_010,path_011
+maths_dept	mv_hostel	NONE	FOUND	450	3	NOT_STEP_FREE	path_010,path_011,path_021
+maths_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	580	4	POSSIBLY_STEP_FREE	path_010,path_011,path_026,path_022
+maths_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+maths_dept	chamundi_hostel	NONE	FOUND	500	3	POSSIBLY_STEP_FREE	path_010,path_011,path_026
+maths_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	500	3	POSSIBLY_STEP_FREE	path_010,path_011,path_026
+maths_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+maths_dept	dj_hostel	NONE	FOUND	550	4	NOT_STEP_FREE	path_010,path_011,path_021,path_023
+maths_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	630	4	POSSIBLY_STEP_FREE	path_010,path_011,path_033,path_024
+maths_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+maths_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+maths_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+maths_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+aero_ise_dept	main_gate	NONE	FOUND	590	5	CONFIRMED_STEP_FREE	path_011,path_008,path_005,path_002,path_001
+aero_ise_dept	main_gate	AVOID_KNOWN_NO	FOUND	590	5	CONFIRMED_STEP_FREE	path_011,path_008,path_005,path_002,path_001
+aero_ise_dept	main_gate	CONFIRMED_ONLY	FOUND	590	5	CONFIRMED_STEP_FREE	path_011,path_008,path_005,path_002,path_001
+aero_ise_dept	back_gate	NONE	FOUND	350	1	POSSIBLY_STEP_FREE	path_033
+aero_ise_dept	back_gate	AVOID_KNOWN_NO	FOUND	350	1	POSSIBLY_STEP_FREE	path_033
+aero_ise_dept	back_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+aero_ise_dept	civil_dept	NONE	FOUND	540	4	CONFIRMED_STEP_FREE	path_011,path_008,path_005,path_002
+aero_ise_dept	civil_dept	AVOID_KNOWN_NO	FOUND	540	4	CONFIRMED_STEP_FREE	path_011,path_008,path_005,path_002
+aero_ise_dept	civil_dept	CONFIRMED_ONLY	FOUND	540	4	CONFIRMED_STEP_FREE	path_011,path_008,path_005,path_002
+aero_ise_dept	cse_dept	NONE	FOUND	340	3	CONFIRMED_STEP_FREE	path_011,path_008,path_005
+aero_ise_dept	cse_dept	AVOID_KNOWN_NO	FOUND	340	3	CONFIRMED_STEP_FREE	path_011,path_008,path_005
+aero_ise_dept	cse_dept	CONFIRMED_ONLY	FOUND	340	3	CONFIRMED_STEP_FREE	path_011,path_008,path_005
+aero_ise_dept	health_centre	NONE	FOUND	320	2	CONFIRMED_STEP_FREE	path_011,path_028
+aero_ise_dept	health_centre	AVOID_KNOWN_NO	FOUND	320	2	CONFIRMED_STEP_FREE	path_011,path_028
+aero_ise_dept	health_centre	CONFIRMED_ONLY	FOUND	320	2	CONFIRMED_STEP_FREE	path_011,path_028
+aero_ise_dept	eee_dept	NONE	FOUND	490	4	NOT_STEP_FREE	path_011,path_008,path_005,path_006
+aero_ise_dept	eee_dept	AVOID_KNOWN_NO	FOUND	590	4	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_027
+aero_ise_dept	eee_dept	CONFIRMED_ONLY	FOUND	590	4	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_027
+aero_ise_dept	ece_dept	NONE	FOUND	620	5	NOT_STEP_FREE	path_011,path_008,path_005,path_006,path_007
+aero_ise_dept	ece_dept	AVOID_KNOWN_NO	FOUND	720	5	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012,path_020
+aero_ise_dept	ece_dept	CONFIRMED_ONLY	FOUND	720	5	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012,path_020
+aero_ise_dept	krishna_hostel	NONE	FOUND	220	2	CONFIRMED_STEP_FREE	path_011,path_008
+aero_ise_dept	krishna_hostel	AVOID_KNOWN_NO	FOUND	220	2	CONFIRMED_STEP_FREE	path_011,path_008
+aero_ise_dept	krishna_hostel	CONFIRMED_ONLY	FOUND	220	2	CONFIRMED_STEP_FREE	path_011,path_008
+aero_ise_dept	iem_dept	NONE	FOUND	370	3	CONFIRMED_STEP_FREE	path_011,path_008,path_009
+aero_ise_dept	iem_dept	AVOID_KNOWN_NO	FOUND	370	3	CONFIRMED_STEP_FREE	path_011,path_008,path_009
+aero_ise_dept	iem_dept	CONFIRMED_ONLY	FOUND	370	3	CONFIRMED_STEP_FREE	path_011,path_008,path_009
+aero_ise_dept	quadrangle	NONE	FOUND	420	3	POSSIBLY_STEP_FREE	path_030,path_018,path_016
+aero_ise_dept	quadrangle	AVOID_KNOWN_NO	FOUND	420	3	POSSIBLY_STEP_FREE	path_030,path_018,path_016
+aero_ise_dept	quadrangle	CONFIRMED_ONLY	FOUND	470	4	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_013
+aero_ise_dept	admin_block	NONE	FOUND	520	4	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012
+aero_ise_dept	admin_block	AVOID_KNOWN_NO	FOUND	520	4	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012
+aero_ise_dept	admin_block	CONFIRMED_ONLY	FOUND	520	4	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012
+aero_ise_dept	mech_dept	NONE	FOUND	620	5	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012,path_014
+aero_ise_dept	mech_dept	AVOID_KNOWN_NO	FOUND	620	5	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012,path_014
+aero_ise_dept	mech_dept	CONFIRMED_ONLY	FOUND	620	5	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012,path_014
+aero_ise_dept	dth	NONE	FOUND	600	5	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012,path_015
+aero_ise_dept	dth	AVOID_KNOWN_NO	FOUND	600	5	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012,path_015
+aero_ise_dept	dth	CONFIRMED_ONLY	FOUND	600	5	CONFIRMED_STEP_FREE	path_011,path_008,path_009,path_012,path_015
+aero_ise_dept	main_canteen	NONE	FOUND	300	2	POSSIBLY_STEP_FREE	path_030,path_018
+aero_ise_dept	main_canteen	AVOID_KNOWN_NO	FOUND	300	2	POSSIBLY_STEP_FREE	path_030,path_018
+aero_ise_dept	main_canteen	CONFIRMED_ONLY	FOUND	480	4	CONFIRMED_STEP_FREE	path_030,path_031,path_019,path_017
+aero_ise_dept	library	NONE	FOUND	380	3	POSSIBLY_STEP_FREE	path_030,path_018,path_017
+aero_ise_dept	library	AVOID_KNOWN_NO	FOUND	380	3	POSSIBLY_STEP_FREE	path_030,path_018,path_017
+aero_ise_dept	library	CONFIRMED_ONLY	FOUND	400	3	CONFIRMED_STEP_FREE	path_030,path_031,path_019
+aero_ise_dept	chemical_dept	NONE	FOUND	310	2	CONFIRMED_STEP_FREE	path_030,path_031
+aero_ise_dept	chemical_dept	AVOID_KNOWN_NO	FOUND	310	2	CONFIRMED_STEP_FREE	path_030,path_031
+aero_ise_dept	chemical_dept	CONFIRMED_ONLY	FOUND	310	2	CONFIRMED_STEP_FREE	path_030,path_031
+aero_ise_dept	et_dept	NONE	FOUND	200	1	CONFIRMED_STEP_FREE	path_030
+aero_ise_dept	et_dept	AVOID_KNOWN_NO	FOUND	200	1	CONFIRMED_STEP_FREE	path_030
+aero_ise_dept	et_dept	CONFIRMED_ONLY	FOUND	200	1	CONFIRMED_STEP_FREE	path_030
+aero_ise_dept	cauvery_hostel	NONE	FOUND	120	1	CONFIRMED_STEP_FREE	path_011
+aero_ise_dept	cauvery_hostel	AVOID_KNOWN_NO	FOUND	120	1	CONFIRMED_STEP_FREE	path_011
+aero_ise_dept	cauvery_hostel	CONFIRMED_ONLY	FOUND	120	1	CONFIRMED_STEP_FREE	path_011
+aero_ise_dept	maths_dept	NONE	FOUND	200	2	CONFIRMED_STEP_FREE	path_011,path_010
+aero_ise_dept	maths_dept	AVOID_KNOWN_NO	FOUND	200	2	CONFIRMED_STEP_FREE	path_011,path_010
+aero_ise_dept	maths_dept	CONFIRMED_ONLY	FOUND	200	2	CONFIRMED_STEP_FREE	path_011,path_010
+aero_ise_dept	aero_ise_dept	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+aero_ise_dept	aero_ise_dept	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+aero_ise_dept	aero_ise_dept	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+aero_ise_dept	mv_hostel	NONE	FOUND	250	1	NOT_STEP_FREE	path_021
+aero_ise_dept	mv_hostel	AVOID_KNOWN_NO	FOUND	380	2	POSSIBLY_STEP_FREE	path_026,path_022
+aero_ise_dept	mv_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+aero_ise_dept	chamundi_hostel	NONE	FOUND	300	1	POSSIBLY_STEP_FREE	path_026
+aero_ise_dept	chamundi_hostel	AVOID_KNOWN_NO	FOUND	300	1	POSSIBLY_STEP_FREE	path_026
+aero_ise_dept	chamundi_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+aero_ise_dept	dj_hostel	NONE	FOUND	350	2	NOT_STEP_FREE	path_021,path_023
+aero_ise_dept	dj_hostel	AVOID_KNOWN_NO	FOUND	430	2	POSSIBLY_STEP_FREE	path_033,path_024
+aero_ise_dept	dj_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+aero_ise_dept	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+aero_ise_dept	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+aero_ise_dept	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+mv_hostel	main_gate	NONE	FOUND	840	6	NOT_STEP_FREE	path_021,path_011,path_008,path_005,path_002,path_001
+mv_hostel	main_gate	AVOID_KNOWN_NO	FOUND	970	7	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008,path_005,path_002,path_001
+mv_hostel	main_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	back_gate	NONE	FOUND	150	1	POSSIBLY_STEP_FREE	path_025
+mv_hostel	back_gate	AVOID_KNOWN_NO	FOUND	150	1	POSSIBLY_STEP_FREE	path_025
+mv_hostel	back_gate	CONFIRMED_ONLY	FOUND	180	2	CONFIRMED_STEP_FREE	path_023,path_024
+mv_hostel	civil_dept	NONE	FOUND	790	5	NOT_STEP_FREE	path_021,path_011,path_008,path_005,path_002
+mv_hostel	civil_dept	AVOID_KNOWN_NO	FOUND	920	6	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008,path_005,path_002
+mv_hostel	civil_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	cse_dept	NONE	FOUND	590	4	NOT_STEP_FREE	path_021,path_011,path_008,path_005
+mv_hostel	cse_dept	AVOID_KNOWN_NO	FOUND	720	5	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008,path_005
+mv_hostel	cse_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	health_centre	NONE	FOUND	570	3	NOT_STEP_FREE	path_021,path_011,path_028
+mv_hostel	health_centre	AVOID_KNOWN_NO	FOUND	700	4	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_028
+mv_hostel	health_centre	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	eee_dept	NONE	FOUND	740	5	NOT_STEP_FREE	path_021,path_011,path_008,path_005,path_006
+mv_hostel	eee_dept	AVOID_KNOWN_NO	FOUND	970	6	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008,path_009,path_027
+mv_hostel	eee_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	ece_dept	NONE	FOUND	870	6	NOT_STEP_FREE	path_021,path_011,path_008,path_005,path_006,path_007
+mv_hostel	ece_dept	AVOID_KNOWN_NO	FOUND	1100	7	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008,path_009,path_012,path_020
+mv_hostel	ece_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	krishna_hostel	NONE	FOUND	470	3	NOT_STEP_FREE	path_021,path_011,path_008
+mv_hostel	krishna_hostel	AVOID_KNOWN_NO	FOUND	600	4	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008
+mv_hostel	krishna_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	iem_dept	NONE	FOUND	620	4	NOT_STEP_FREE	path_021,path_011,path_008,path_009
+mv_hostel	iem_dept	AVOID_KNOWN_NO	FOUND	750	5	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008,path_009
+mv_hostel	iem_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	quadrangle	NONE	FOUND	670	4	NOT_STEP_FREE	path_021,path_030,path_018,path_016
+mv_hostel	quadrangle	AVOID_KNOWN_NO	FOUND	800	5	POSSIBLY_STEP_FREE	path_022,path_026,path_030,path_018,path_016
+mv_hostel	quadrangle	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	admin_block	NONE	FOUND	770	5	NOT_STEP_FREE	path_021,path_011,path_008,path_009,path_012
+mv_hostel	admin_block	AVOID_KNOWN_NO	FOUND	900	6	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008,path_009,path_012
+mv_hostel	admin_block	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	mech_dept	NONE	FOUND	870	6	NOT_STEP_FREE	path_021,path_011,path_008,path_009,path_012,path_014
+mv_hostel	mech_dept	AVOID_KNOWN_NO	FOUND	1000	7	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008,path_009,path_012,path_014
+mv_hostel	mech_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	dth	NONE	FOUND	850	6	NOT_STEP_FREE	path_021,path_011,path_008,path_009,path_012,path_015
+mv_hostel	dth	AVOID_KNOWN_NO	FOUND	980	7	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_008,path_009,path_012,path_015
+mv_hostel	dth	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	main_canteen	NONE	FOUND	550	3	NOT_STEP_FREE	path_021,path_030,path_018
+mv_hostel	main_canteen	AVOID_KNOWN_NO	FOUND	680	4	POSSIBLY_STEP_FREE	path_022,path_026,path_030,path_018
+mv_hostel	main_canteen	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	library	NONE	FOUND	630	4	NOT_STEP_FREE	path_021,path_030,path_018,path_017
+mv_hostel	library	AVOID_KNOWN_NO	FOUND	760	5	POSSIBLY_STEP_FREE	path_022,path_026,path_030,path_018,path_017
+mv_hostel	library	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	chemical_dept	NONE	FOUND	560	3	NOT_STEP_FREE	path_021,path_030,path_031
+mv_hostel	chemical_dept	AVOID_KNOWN_NO	FOUND	690	4	POSSIBLY_STEP_FREE	path_022,path_026,path_030,path_031
+mv_hostel	chemical_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	et_dept	NONE	FOUND	450	2	NOT_STEP_FREE	path_021,path_030
+mv_hostel	et_dept	AVOID_KNOWN_NO	FOUND	580	3	POSSIBLY_STEP_FREE	path_022,path_026,path_030
+mv_hostel	et_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	cauvery_hostel	NONE	FOUND	370	2	NOT_STEP_FREE	path_021,path_011
+mv_hostel	cauvery_hostel	AVOID_KNOWN_NO	FOUND	500	3	POSSIBLY_STEP_FREE	path_022,path_026,path_011
+mv_hostel	cauvery_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	maths_dept	NONE	FOUND	450	3	NOT_STEP_FREE	path_021,path_011,path_010
+mv_hostel	maths_dept	AVOID_KNOWN_NO	FOUND	580	4	POSSIBLY_STEP_FREE	path_022,path_026,path_011,path_010
+mv_hostel	maths_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	aero_ise_dept	NONE	FOUND	250	1	NOT_STEP_FREE	path_021
+mv_hostel	aero_ise_dept	AVOID_KNOWN_NO	FOUND	380	2	POSSIBLY_STEP_FREE	path_022,path_026
+mv_hostel	aero_ise_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+mv_hostel	mv_hostel	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+mv_hostel	mv_hostel	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+mv_hostel	mv_hostel	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+mv_hostel	chamundi_hostel	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_022
+mv_hostel	chamundi_hostel	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_022
+mv_hostel	chamundi_hostel	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_022
+mv_hostel	dj_hostel	NONE	FOUND	100	1	CONFIRMED_STEP_FREE	path_023
+mv_hostel	dj_hostel	AVOID_KNOWN_NO	FOUND	100	1	CONFIRMED_STEP_FREE	path_023
+mv_hostel	dj_hostel	CONFIRMED_ONLY	FOUND	100	1	CONFIRMED_STEP_FREE	path_023
+mv_hostel	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+mv_hostel	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+mv_hostel	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+chamundi_hostel	main_gate	NONE	FOUND	890	6	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_005,path_002,path_001
+chamundi_hostel	main_gate	AVOID_KNOWN_NO	FOUND	890	6	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_005,path_002,path_001
+chamundi_hostel	main_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	back_gate	NONE	FOUND	230	2	POSSIBLY_STEP_FREE	path_022,path_025
+chamundi_hostel	back_gate	AVOID_KNOWN_NO	FOUND	230	2	POSSIBLY_STEP_FREE	path_022,path_025
+chamundi_hostel	back_gate	CONFIRMED_ONLY	FOUND	260	3	CONFIRMED_STEP_FREE	path_022,path_023,path_024
+chamundi_hostel	civil_dept	NONE	FOUND	840	5	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_005,path_002
+chamundi_hostel	civil_dept	AVOID_KNOWN_NO	FOUND	840	5	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_005,path_002
+chamundi_hostel	civil_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	cse_dept	NONE	FOUND	640	4	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_005
+chamundi_hostel	cse_dept	AVOID_KNOWN_NO	FOUND	640	4	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_005
+chamundi_hostel	cse_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	health_centre	NONE	FOUND	620	3	POSSIBLY_STEP_FREE	path_026,path_011,path_028
+chamundi_hostel	health_centre	AVOID_KNOWN_NO	FOUND	620	3	POSSIBLY_STEP_FREE	path_026,path_011,path_028
+chamundi_hostel	health_centre	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	eee_dept	NONE	FOUND	790	5	NOT_STEP_FREE	path_026,path_011,path_008,path_005,path_006
+chamundi_hostel	eee_dept	AVOID_KNOWN_NO	FOUND	890	5	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009,path_027
+chamundi_hostel	eee_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	ece_dept	NONE	FOUND	920	6	NOT_STEP_FREE	path_026,path_011,path_008,path_005,path_006,path_007
+chamundi_hostel	ece_dept	AVOID_KNOWN_NO	FOUND	1020	6	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009,path_012,path_020
+chamundi_hostel	ece_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	krishna_hostel	NONE	FOUND	520	3	POSSIBLY_STEP_FREE	path_026,path_011,path_008
+chamundi_hostel	krishna_hostel	AVOID_KNOWN_NO	FOUND	520	3	POSSIBLY_STEP_FREE	path_026,path_011,path_008
+chamundi_hostel	krishna_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	iem_dept	NONE	FOUND	670	4	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009
+chamundi_hostel	iem_dept	AVOID_KNOWN_NO	FOUND	670	4	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009
+chamundi_hostel	iem_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	quadrangle	NONE	FOUND	720	4	POSSIBLY_STEP_FREE	path_026,path_030,path_018,path_016
+chamundi_hostel	quadrangle	AVOID_KNOWN_NO	FOUND	720	4	POSSIBLY_STEP_FREE	path_026,path_030,path_018,path_016
+chamundi_hostel	quadrangle	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	admin_block	NONE	FOUND	820	5	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009,path_012
+chamundi_hostel	admin_block	AVOID_KNOWN_NO	FOUND	820	5	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009,path_012
+chamundi_hostel	admin_block	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	mech_dept	NONE	FOUND	920	6	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009,path_012,path_014
+chamundi_hostel	mech_dept	AVOID_KNOWN_NO	FOUND	920	6	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009,path_012,path_014
+chamundi_hostel	mech_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	dth	NONE	FOUND	900	6	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009,path_012,path_015
+chamundi_hostel	dth	AVOID_KNOWN_NO	FOUND	900	6	POSSIBLY_STEP_FREE	path_026,path_011,path_008,path_009,path_012,path_015
+chamundi_hostel	dth	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	main_canteen	NONE	FOUND	600	3	POSSIBLY_STEP_FREE	path_026,path_030,path_018
+chamundi_hostel	main_canteen	AVOID_KNOWN_NO	FOUND	600	3	POSSIBLY_STEP_FREE	path_026,path_030,path_018
+chamundi_hostel	main_canteen	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	library	NONE	FOUND	680	4	POSSIBLY_STEP_FREE	path_026,path_030,path_018,path_017
+chamundi_hostel	library	AVOID_KNOWN_NO	FOUND	680	4	POSSIBLY_STEP_FREE	path_026,path_030,path_018,path_017
+chamundi_hostel	library	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	chemical_dept	NONE	FOUND	610	3	POSSIBLY_STEP_FREE	path_026,path_030,path_031
+chamundi_hostel	chemical_dept	AVOID_KNOWN_NO	FOUND	610	3	POSSIBLY_STEP_FREE	path_026,path_030,path_031
+chamundi_hostel	chemical_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	et_dept	NONE	FOUND	500	2	POSSIBLY_STEP_FREE	path_026,path_030
+chamundi_hostel	et_dept	AVOID_KNOWN_NO	FOUND	500	2	POSSIBLY_STEP_FREE	path_026,path_030
+chamundi_hostel	et_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	cauvery_hostel	NONE	FOUND	420	2	POSSIBLY_STEP_FREE	path_026,path_011
+chamundi_hostel	cauvery_hostel	AVOID_KNOWN_NO	FOUND	420	2	POSSIBLY_STEP_FREE	path_026,path_011
+chamundi_hostel	cauvery_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	maths_dept	NONE	FOUND	500	3	POSSIBLY_STEP_FREE	path_026,path_011,path_010
+chamundi_hostel	maths_dept	AVOID_KNOWN_NO	FOUND	500	3	POSSIBLY_STEP_FREE	path_026,path_011,path_010
+chamundi_hostel	maths_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	aero_ise_dept	NONE	FOUND	300	1	POSSIBLY_STEP_FREE	path_026
+chamundi_hostel	aero_ise_dept	AVOID_KNOWN_NO	FOUND	300	1	POSSIBLY_STEP_FREE	path_026
+chamundi_hostel	aero_ise_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+chamundi_hostel	mv_hostel	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_022
+chamundi_hostel	mv_hostel	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_022
+chamundi_hostel	mv_hostel	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_022
+chamundi_hostel	chamundi_hostel	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+chamundi_hostel	chamundi_hostel	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+chamundi_hostel	chamundi_hostel	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+chamundi_hostel	dj_hostel	NONE	FOUND	180	2	CONFIRMED_STEP_FREE	path_022,path_023
+chamundi_hostel	dj_hostel	AVOID_KNOWN_NO	FOUND	180	2	CONFIRMED_STEP_FREE	path_022,path_023
+chamundi_hostel	dj_hostel	CONFIRMED_ONLY	FOUND	180	2	CONFIRMED_STEP_FREE	path_022,path_023
+chamundi_hostel	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+chamundi_hostel	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+chamundi_hostel	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+dj_hostel	main_gate	NONE	FOUND	940	7	NOT_STEP_FREE	path_023,path_021,path_011,path_008,path_005,path_002,path_001
+dj_hostel	main_gate	AVOID_KNOWN_NO	FOUND	1020	7	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008,path_005,path_002,path_001
+dj_hostel	main_gate	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	back_gate	NONE	FOUND	80	1	CONFIRMED_STEP_FREE	path_024
+dj_hostel	back_gate	AVOID_KNOWN_NO	FOUND	80	1	CONFIRMED_STEP_FREE	path_024
+dj_hostel	back_gate	CONFIRMED_ONLY	FOUND	80	1	CONFIRMED_STEP_FREE	path_024
+dj_hostel	civil_dept	NONE	FOUND	890	6	NOT_STEP_FREE	path_023,path_021,path_011,path_008,path_005,path_002
+dj_hostel	civil_dept	AVOID_KNOWN_NO	FOUND	970	6	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008,path_005,path_002
+dj_hostel	civil_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	cse_dept	NONE	FOUND	690	5	NOT_STEP_FREE	path_023,path_021,path_011,path_008,path_005
+dj_hostel	cse_dept	AVOID_KNOWN_NO	FOUND	770	5	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008,path_005
+dj_hostel	cse_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	health_centre	NONE	FOUND	670	4	NOT_STEP_FREE	path_023,path_021,path_011,path_028
+dj_hostel	health_centre	AVOID_KNOWN_NO	FOUND	750	4	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_028
+dj_hostel	health_centre	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	eee_dept	NONE	FOUND	840	6	NOT_STEP_FREE	path_023,path_021,path_011,path_008,path_005,path_006
+dj_hostel	eee_dept	AVOID_KNOWN_NO	FOUND	1020	6	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008,path_009,path_027
+dj_hostel	eee_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	ece_dept	NONE	FOUND	970	7	NOT_STEP_FREE	path_023,path_021,path_011,path_008,path_005,path_006,path_007
+dj_hostel	ece_dept	AVOID_KNOWN_NO	FOUND	1150	7	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008,path_009,path_012,path_020
+dj_hostel	ece_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	krishna_hostel	NONE	FOUND	570	4	NOT_STEP_FREE	path_023,path_021,path_011,path_008
+dj_hostel	krishna_hostel	AVOID_KNOWN_NO	FOUND	650	4	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008
+dj_hostel	krishna_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	iem_dept	NONE	FOUND	720	5	NOT_STEP_FREE	path_023,path_021,path_011,path_008,path_009
+dj_hostel	iem_dept	AVOID_KNOWN_NO	FOUND	800	5	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008,path_009
+dj_hostel	iem_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	quadrangle	NONE	FOUND	770	5	NOT_STEP_FREE	path_023,path_021,path_030,path_018,path_016
+dj_hostel	quadrangle	AVOID_KNOWN_NO	FOUND	850	5	POSSIBLY_STEP_FREE	path_024,path_033,path_030,path_018,path_016
+dj_hostel	quadrangle	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	admin_block	NONE	FOUND	870	6	NOT_STEP_FREE	path_023,path_021,path_011,path_008,path_009,path_012
+dj_hostel	admin_block	AVOID_KNOWN_NO	FOUND	950	6	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008,path_009,path_012
+dj_hostel	admin_block	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	mech_dept	NONE	FOUND	970	7	NOT_STEP_FREE	path_023,path_021,path_011,path_008,path_009,path_012,path_014
+dj_hostel	mech_dept	AVOID_KNOWN_NO	FOUND	1050	7	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008,path_009,path_012,path_014
+dj_hostel	mech_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	dth	NONE	FOUND	950	7	NOT_STEP_FREE	path_023,path_021,path_011,path_008,path_009,path_012,path_015
+dj_hostel	dth	AVOID_KNOWN_NO	FOUND	1030	7	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_008,path_009,path_012,path_015
+dj_hostel	dth	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	main_canteen	NONE	FOUND	650	4	NOT_STEP_FREE	path_023,path_021,path_030,path_018
+dj_hostel	main_canteen	AVOID_KNOWN_NO	FOUND	730	4	POSSIBLY_STEP_FREE	path_024,path_033,path_030,path_018
+dj_hostel	main_canteen	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	library	NONE	FOUND	730	5	NOT_STEP_FREE	path_023,path_021,path_030,path_018,path_017
+dj_hostel	library	AVOID_KNOWN_NO	FOUND	810	5	POSSIBLY_STEP_FREE	path_024,path_033,path_030,path_018,path_017
+dj_hostel	library	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	chemical_dept	NONE	FOUND	660	4	NOT_STEP_FREE	path_023,path_021,path_030,path_031
+dj_hostel	chemical_dept	AVOID_KNOWN_NO	FOUND	740	4	POSSIBLY_STEP_FREE	path_024,path_033,path_030,path_031
+dj_hostel	chemical_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	et_dept	NONE	FOUND	550	3	NOT_STEP_FREE	path_023,path_021,path_030
+dj_hostel	et_dept	AVOID_KNOWN_NO	FOUND	630	3	POSSIBLY_STEP_FREE	path_024,path_033,path_030
+dj_hostel	et_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	cauvery_hostel	NONE	FOUND	470	3	NOT_STEP_FREE	path_023,path_021,path_011
+dj_hostel	cauvery_hostel	AVOID_KNOWN_NO	FOUND	550	3	POSSIBLY_STEP_FREE	path_024,path_033,path_011
+dj_hostel	cauvery_hostel	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	maths_dept	NONE	FOUND	550	4	NOT_STEP_FREE	path_023,path_021,path_011,path_010
+dj_hostel	maths_dept	AVOID_KNOWN_NO	FOUND	630	4	POSSIBLY_STEP_FREE	path_024,path_033,path_011,path_010
+dj_hostel	maths_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	aero_ise_dept	NONE	FOUND	350	2	NOT_STEP_FREE	path_023,path_021
+dj_hostel	aero_ise_dept	AVOID_KNOWN_NO	FOUND	430	2	POSSIBLY_STEP_FREE	path_024,path_033
+dj_hostel	aero_ise_dept	CONFIRMED_ONLY	BLOCKED_BY_ACCESSIBILITY	0	0	NONE	
+dj_hostel	mv_hostel	NONE	FOUND	100	1	CONFIRMED_STEP_FREE	path_023
+dj_hostel	mv_hostel	AVOID_KNOWN_NO	FOUND	100	1	CONFIRMED_STEP_FREE	path_023
+dj_hostel	mv_hostel	CONFIRMED_ONLY	FOUND	100	1	CONFIRMED_STEP_FREE	path_023
+dj_hostel	chamundi_hostel	NONE	FOUND	180	2	CONFIRMED_STEP_FREE	path_023,path_022
+dj_hostel	chamundi_hostel	AVOID_KNOWN_NO	FOUND	180	2	CONFIRMED_STEP_FREE	path_023,path_022
+dj_hostel	chamundi_hostel	CONFIRMED_ONLY	FOUND	180	2	CONFIRMED_STEP_FREE	path_023,path_022
+dj_hostel	dj_hostel	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+dj_hostel	dj_hostel	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+dj_hostel	dj_hostel	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
+dj_hostel	demo_isolated	NONE	NO_CONNECTION	0	0	NONE	
+dj_hostel	demo_isolated	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+dj_hostel	demo_isolated	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	main_gate	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	main_gate	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	main_gate	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	back_gate	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	back_gate	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	back_gate	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	civil_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	civil_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	civil_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	cse_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	cse_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	cse_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	health_centre	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	health_centre	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	health_centre	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	eee_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	eee_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	eee_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	ece_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	ece_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	ece_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	krishna_hostel	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	krishna_hostel	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	krishna_hostel	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	iem_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	iem_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	iem_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	quadrangle	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	quadrangle	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	quadrangle	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	admin_block	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	admin_block	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	admin_block	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	mech_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	mech_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	mech_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	dth	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	dth	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	dth	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	main_canteen	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	main_canteen	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	main_canteen	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	library	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	library	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	library	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	chemical_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	chemical_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	chemical_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	et_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	et_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	et_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	cauvery_hostel	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	cauvery_hostel	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	cauvery_hostel	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	maths_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	maths_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	maths_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	aero_ise_dept	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	aero_ise_dept	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	aero_ise_dept	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	mv_hostel	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	mv_hostel	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	mv_hostel	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	chamundi_hostel	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	chamundi_hostel	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	chamundi_hostel	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	dj_hostel	NONE	NO_CONNECTION	0	0	NONE	
+demo_isolated	dj_hostel	AVOID_KNOWN_NO	NO_CONNECTION	0	0	NONE	
+demo_isolated	dj_hostel	CONFIRMED_ONLY	NO_CONNECTION	0	0	NONE	
+demo_isolated	demo_isolated	NONE	FOUND	0	0	CONFIRMED_STEP_FREE	
+demo_isolated	demo_isolated	AVOID_KNOWN_NO	FOUND	0	0	CONFIRMED_STEP_FREE	
+demo_isolated	demo_isolated	CONFIRMED_ONLY	FOUND	0	0	CONFIRMED_STEP_FREE	
